@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1143" width="2048" height="1143" role="img" aria-label="Diagram of SaaS build order: core loop first, supporting features next, everything else later">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f1f1f"/>
+      <stop offset="1" stop-color="#141414"/>
+    </linearGradient>
+    <linearGradient id="tealFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#26d4c2" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#26d4c2" stop-opacity="0.15"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity="0.028" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="2048" height="1143" fill="url(#bg)"/>
+  <rect width="2048" height="1143" fill="url(#grid)"/>
+  <rect x="0" y="0" width="2048" height="4" fill="url(#tealFade)"/>
+
+  <g font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="120" y="152" fill="#26d4c2" font-size="26" font-weight="700" letter-spacing="6">NO ANTENNA / BUILD ORDER</text>
+    <text x="120" y="248" fill="#f7faf7" font-size="74" font-weight="700">What goes into version one</text>
+    <text x="120" y="310" fill="#b7c0ba" font-size="30" font-weight="400">Most SaaS products are not too small at launch. They are too wide.</text>
+
+    <!-- Column 1: core loop -->
+    <g>
+      <rect x="120" y="376" width="549" height="492" rx="22" fill="#26d4c2" fill-opacity="0.07" stroke="#26d4c2" stroke-opacity="0.75" stroke-width="2"/>
+      <text x="168" y="442" fill="#26d4c2" font-size="22" font-weight="700" letter-spacing="4">01 / BUILD NOW</text>
+      <text x="168" y="504" fill="#f7faf7" font-size="40" font-weight="700">The core loop</text>
+      <line x1="168" y1="540" x2="621" y2="540" stroke="#26d4c2" stroke-opacity="0.3" stroke-width="2"/>
+      <g fill="#e6eae6" font-size="27">
+        <circle cx="178" cy="594" r="6" fill="#26d4c2"/><text x="208" y="603">Sign up and get in</text>
+        <circle cx="178" cy="658" r="6" fill="#26d4c2"/><text x="208" y="667">Do the one job</text>
+        <circle cx="178" cy="722" r="6" fill="#26d4c2"/><text x="208" y="731">See the result</text>
+        <circle cx="178" cy="786" r="6" fill="#26d4c2"/><text x="208" y="795">Come back tomorrow</text>
+      </g>
+    </g>
+
+    <!-- Column 2: supporting -->
+    <g>
+      <rect x="749" y="376" width="549" height="492" rx="22" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+      <text x="797" y="442" fill="#b7c0ba" font-size="22" font-weight="700" letter-spacing="4">02 / BUILD NEXT</text>
+      <text x="797" y="504" fill="#f0f2ef" font-size="40" font-weight="700">What keeps it running</text>
+      <line x1="797" y1="540" x2="1250" y2="540" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+      <g fill="#b7c0ba" font-size="27">
+        <circle cx="807" cy="594" r="6" fill="#8c9990"/><text x="837" y="603">Taking payment</text>
+        <circle cx="807" cy="658" r="6" fill="#8c9990"/><text x="837" y="667">Password reset</text>
+        <circle cx="807" cy="722" r="6" fill="#8c9990"/><text x="837" y="731">A way to get support</text>
+        <circle cx="807" cy="786" r="6" fill="#8c9990"/><text x="837" y="795">Knowing what broke</text>
+      </g>
+    </g>
+
+    <!-- Column 3: later -->
+    <g opacity="0.55">
+      <rect x="1378" y="376" width="549" height="492" rx="22" fill="#ffffff" fill-opacity="0.02" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2" stroke-dasharray="10 8"/>
+      <text x="1426" y="442" fill="#8c9990" font-size="22" font-weight="700" letter-spacing="4">03 / NOT YET</text>
+      <text x="1426" y="504" fill="#b7c0ba" font-size="40" font-weight="700">The things that wait</text>
+      <line x1="1426" y1="540" x2="1879" y2="540" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+      <g fill="#8c9990" font-size="27">
+        <circle cx="1436" cy="594" r="6" fill="#596660"/><text x="1466" y="603">Admin dashboard</text>
+        <circle cx="1436" cy="658" r="6" fill="#596660"/><text x="1466" y="667">Settings for everything</text>
+        <circle cx="1436" cy="722" r="6" fill="#596660"/><text x="1466" y="731">Every integration</text>
+        <circle cx="1436" cy="786" r="6" fill="#596660"/><text x="1466" y="795">The mobile app</text>
+      </g>
+    </g>
+
+    <!-- Bottom rail -->
+    <g>
+      <line x1="120" y1="976" x2="1927" y2="976" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+      <g font-size="24" font-weight="700" letter-spacing="4">
+        <circle cx="132" cy="976" r="9" fill="#26d4c2"/>
+        <text x="120" y="1032" fill="#26d4c2">SHIP</text>
+        <circle cx="1024" cy="976" r="9" fill="#b7c0ba"/>
+        <text x="992" y="1032" fill="#b7c0ba">LEARN</text>
+        <circle cx="1915" cy="976" r="9" fill="#b7c0ba"/>
+        <text x="1845" y="1032" fill="#b7c0ba">EXPAND</text>
+      </g>
+      <text x="120" y="1090" fill="#596660" font-size="23">Everything in column three is easier to add once people are using column one.</text>
+    </g>
+  </g>
+</svg>
