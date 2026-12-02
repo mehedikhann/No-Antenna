@@ -487,3 +487,8 @@ img { max-width: 100%; display: block; }
 .service-landing .article-body ul { margin: 0 0 22px; padding-left: 22px; line-height: 1.7; }
 .service-landing .article-body li { margin-bottom: 6px; }
 .service-landing .article-body section { margin: 0; }
+
+/* Footer service links get their own row so the legal row stays short. */
+.footer-services { display: flex; flex-wrap: wrap; gap: 10px 24px; padding-top: 32px; padding-bottom: 24px; }
+.footer-services a { color: #a2aea5; text-decoration: none; }
+.footer-services a:hover { color: var(--teal); }
