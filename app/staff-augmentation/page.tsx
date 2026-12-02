@@ -4,7 +4,7 @@ import ServicePage, { serviceMetadata, type ServicePageProps } from "../service-
 
 const path = "/staff-augmentation";
 const title = "Staff Augmentation for Software Teams | No Antenna";
-const description = "Add a Forward Deployment Engineer, Full Stack Engineer, UI/UX designer or Web & Mobile App Developer to your team. Staff augmentation from Dhaka, Bangladesh.";
+const description = "Add a Forward Deployed Engineer, Full Stack Engineer, UI/UX designer or Web & Mobile App Developer to your team. Staff augmentation from Dhaka, Bangladesh.";
 
 export const metadata: Metadata = {
   ...serviceMetadata({ path, title, description }),
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
 
 const faqs: [string, string][] = [
   ["What is staff augmentation?", "It is adding outside specialists to your own team for a period of time. They work on your product and take direction from your people, while the provider that supplied them remains their employer."],
-  ["Which roles can I add to my team?", "We offer four roles: Forward Deployment Engineer, Full Stack Engineer, UI/UX designer and Web & Mobile App Developer. Tell us which one you need, the skills that matter for your product and how long you expect to need them."],
+  ["Which roles can I add to my team?", "We offer four roles: Forward Deployed Engineer, Full Stack Engineer, UI/UX designer and Web & Mobile App Developer. Tell us which one you need, the skills that matter for your product and how long you expect to need them."],
   ["How do I start a staff augmentation engagement with No Antenna?", "Tell us the roles you need, the skills, when you want to start and how long you expect to need them. We talk through the details with you before anything is agreed."],
-  ["What does staff augmentation cost?", "This page does not list rates, because they depend on the role and the length of the engagement. We discuss roles, duration and commercial terms with you before anything is agreed, and we put them in writing."],
+  ["What does staff augmentation cost?", "Staff augmentation is custom priced. The rate depends on the role and how long you need it, so we quote after a discussion and put the commercial terms in writing before anything starts."],
   ["Who directs the work?", "You do. In staff augmentation you stay in charge of priorities and the result, and the people we supply work inside your team. If you want a provider to take responsibility for a finished product instead, a project engagement or a dedicated team may suit you better."],
   ["What should the contract cover?", "At minimum: who owns the code and other work, how replacement works, notice and handover when the engagement ends, and access to your systems. Our guide lists the questions to ask any provider, including us."],
   ["Can we work across time zones?", "Yes. We are based in Dhaka (GMT+6) and open every day from 9:00 AM to 7:00 PM. We agree the overlap hours and meeting rhythm with you at the start."],
@@ -49,7 +49,7 @@ const props: ServicePageProps = {
     </> },
     { id: "roles", nav: "Roles", heading: "Roles you can add", content: <>
       <p>We currently offer four roles. Each is added to your team and takes direction from you.</p>
-      <div className="article-point"><span>01</span><div><h3>Forward Deployment Engineer</h3><p>An engineer who works close to your team and your product, helping get software working in your own setting.</p></div></div>
+      <div className="article-point"><span>01</span><div><h3>Forward Deployed Engineer (FDE)</h3><p>A technical professional who works directly with you to design, develop, integrate and deploy software that solves a real business problem. An FDE sits between software engineering, solution architecture, client engagement and delivery. Typical work includes:</p><ul><li>Analysing your business challenges, workflows and technical requirements.</li><li>Designing scalable solutions that fit your needs.</li><li>Writing production-ready code, building APIs and customising applications.</li><li>Connecting new software to existing ERP, CRM, database and third-party systems.</li><li>Deploying into your environment, in the cloud or on-premises.</li><li>Working with your stakeholders, technical teams and decision-makers.</li><li>Troubleshooting and improving performance.</li><li>Passing customer requirements and implementation lessons back to your product engineers.</li></ul></div></div>
       <div className="article-point"><span>02</span><div><h3>Full Stack Engineer</h3><p>Front-end and back-end development on your product.</p></div></div>
       <div className="article-point"><span>03</span><div><h3>UI/UX designer</h3><p>Interface and experience design for web and mobile products.</p></div></div>
       <div className="article-point"><span>04</span><div><h3>Web &amp; Mobile App Developer</h3><p>Building and maintaining web and mobile apps.</p></div></div>
@@ -78,7 +78,7 @@ const props: ServicePageProps = {
     </> },
     { id: "time-zones", nav: "Working with Dhaka", heading: "Working with a team in Dhaka", content: <>
       <p>Bangladesh Standard Time is GMT+6. How much working overlap you get depends on where you are, so we settle it at the start and write the hours into the plan. Our hours are 9:00 AM to 7:00 PM GMT+6, every day.</p>
-      <p>Commercial terms for staff augmentation are agreed per engagement. They are separate from our <Link href="/web-and-mobile-app-development">web and mobile app pricing</Link>, which covers app projects.</p>
+      <p>Staff augmentation is custom priced, and commercial terms are agreed per engagement. They are separate from our <Link href="/web-and-mobile-app-development">web and mobile app pricing</Link>, which covers app projects.</p>
     </> },
   ],
 };
