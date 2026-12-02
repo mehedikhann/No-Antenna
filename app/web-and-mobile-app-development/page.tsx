@@ -147,6 +147,10 @@ export default function WebAndMobileAppDevelopment() {
           An example of our own product work is <Link href="/work/athlo-club">Athlo Club</Link>,
           a sports platform for players and venues, made by No Antenna.
         </p>
+        <p className="body-3">
+          Deciding between an agency, a freelancer, and your own team? Read our{" "}
+          <Link href="/compare/software-agency-vs-freelancer-vs-in-house">comparison of the three routes</Link>.
+        </p>
 
         <h2 className="heading-5">Common questions</h2>
         {faqs.map(([question, answer]) => (
