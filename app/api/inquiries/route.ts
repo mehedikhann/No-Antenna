@@ -8,6 +8,7 @@ const allowedServices = new Set([
   "Web & Mobile Apps Development",
   "Game Development",
   "Animated Content Development",
+  "Staff Augmentation",
   "Not sure yet",
 ]);
 

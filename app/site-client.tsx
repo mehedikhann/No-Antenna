@@ -4,6 +4,13 @@ import { FormEvent, useEffect, useState } from "react";
 import { BracketsCurly, FacebookLogo, InstagramLogo, LightbulbFilament, LinkedinLogo } from "@phosphor-icons/react";
 import { faqs } from "./faqs";
 
+const serviceLinks: Record<string, [string, string]> = {
+  "01": ["/custom-software-development", "Custom software details"],
+  "02": ["/saas-development", "SaaS development details"],
+  "04": ["/web-and-mobile-app-development", "See pricing and details"],
+  "07": ["/staff-augmentation", "Staff augmentation details"],
+};
+
 const services = [
   ["01", "Custom Software Development", "Purpose built systems shaped around your operations, workflows, and growth plans.", "Internal platforms · Business tools · Integrations"],
   ["02", "SaaS Product Development", "Turn a product idea into a usable platform with a clear path for iteration.", "Product planning · MVPs · Subscription platforms"],
@@ -116,6 +123,14 @@ export default function SiteClient() {
       window.removeEventListener("resize", schedule);
       if (frame) window.cancelAnimationFrame(frame);
     };
+  }, []);
+
+  useEffect(() => {
+    // Service pages link here with ?service=<slug>#discussion so the form arrives preselected.
+    const slugs: Record<string, string> = { "custom-software": "Custom Software Development", saas: "SaaS Product Development", "staff-augmentation": "Staff Augmentation" };
+    const label = slugs[new URLSearchParams(window.location.search).get("service") ?? ""];
+    const select = document.querySelector<HTMLSelectElement>('select[name="service"]');
+    if (label && select) select.value = label;
   }, []);
 
   useEffect(() => {
@@ -240,7 +255,7 @@ export default function SiteClient() {
         <section className="services-section" id="services" aria-labelledby="services-heading">
           <div className="container"><div className="section-header" data-reveal><div className="section-identity"><span className="section-icon build-icon" aria-hidden="true"><BracketsCurly size={32} weight="duotone" /></span><p className="section-label caption-3">02 / HOW WE HELP</p></div><div><h2 id="services-heading" className="heading-2">The right team for<br />the work ahead.</h2><p className="body-3">Seven focused services, connected by one idea: the work should make a meaningful difference to the people using it.</p></div></div>
             <div className="service-grid">{services.map(([number, title, description, detail]) => (
-              <article className="service-card" key={number} data-reveal><div className="service-top"><span className="caption-3">{number}</span></div><div><h3 className="heading-5">{title}</h3><p className="body-3">{description}</p></div><span className="service-detail caption-2">{detail}</span>{number === "04" && <a className="text-link button-md" href="/web-and-mobile-app-development">See pricing and details</a>}</article>
+              <article className="service-card" key={number} data-reveal><div className="service-top"><span className="caption-3">{number}</span></div><div><h3 className="heading-5">{title}</h3><p className="body-3">{description}</p></div><span className="service-detail caption-2">{detail}</span>{serviceLinks[number] && <a className="text-link button-md" href={serviceLinks[number][0]}>{serviceLinks[number][1]}</a>}</article>
             ))}</div>
           </div>
         </section>
@@ -343,7 +358,7 @@ export default function SiteClient() {
           </div>
         </section>
       </main>
-      <footer className="site-footer"><div className="container footer-top"><div><a className="footer-brand" href="#top" aria-label="No Antenna home"><img src="/no-antenna-wordmark.png" alt="No Antenna" /></a><p className="body-6">Software built for what comes next.</p></div><div className="footer-contact"><div className="footer-nap"><a className="footer-email title-2" href="mailto:contact@noantenna.com">contact@noantenna.com</a><a className="footer-phone title-2" href="tel:+8801886500133">+880 1886 500133</a><p className="footer-hours caption-2">Dhaka, Bangladesh · Open every day, 9:00 AM to 7:00 PM (GMT+6)</p></div><nav className="footer-social" aria-label="Social media"><a href="https://web.facebook.com/noantenna1/" target="_blank" rel="noopener noreferrer"><FacebookLogo size={20} weight="fill" aria-hidden="true" />Facebook</a><a href="https://www.linkedin.com/company/noantenna/" target="_blank" rel="noopener noreferrer"><LinkedinLogo size={20} weight="fill" aria-hidden="true" />LinkedIn</a><a href="https://www.instagram.com/no.antenna" target="_blank" rel="noopener noreferrer"><InstagramLogo size={20} weight="regular" aria-hidden="true" />Instagram</a></nav></div></div><div className="container footer-bottom caption-5"><span>© 2026 No Antenna</span><span>Dhaka, Bangladesh · Working globally</span><div><a href="/web-and-mobile-app-development">Web &amp; mobile apps</a><a href="/blog">Blog</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="#top">Back to top</a></div></div></footer>
+      <footer className="site-footer"><div className="container footer-top"><div><a className="footer-brand" href="#top" aria-label="No Antenna home"><img src="/no-antenna-wordmark.png" alt="No Antenna" /></a><p className="body-6">Software built for what comes next.</p></div><div className="footer-contact"><div className="footer-nap"><a className="footer-email title-2" href="mailto:contact@noantenna.com">contact@noantenna.com</a><a className="footer-phone title-2" href="tel:+8801886500133">+880 1886 500133</a><p className="footer-hours caption-2">Dhaka, Bangladesh · Open every day, 9:00 AM to 7:00 PM (GMT+6)</p></div><nav className="footer-social" aria-label="Social media"><a href="https://web.facebook.com/noantenna1/" target="_blank" rel="noopener noreferrer"><FacebookLogo size={20} weight="fill" aria-hidden="true" />Facebook</a><a href="https://www.linkedin.com/company/noantenna/" target="_blank" rel="noopener noreferrer"><LinkedinLogo size={20} weight="fill" aria-hidden="true" />LinkedIn</a><a href="https://www.instagram.com/no.antenna" target="_blank" rel="noopener noreferrer"><InstagramLogo size={20} weight="regular" aria-hidden="true" />Instagram</a></nav></div></div><div className="container footer-bottom caption-5"><span>© 2026 No Antenna</span><span>Dhaka, Bangladesh · Working globally</span><div><a href="/custom-software-development">Custom software</a><a href="/saas-development">SaaS development</a><a href="/staff-augmentation">Staff augmentation</a><a href="/web-and-mobile-app-development">Web &amp; mobile apps</a><a href="/blog">Blog</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="#top">Back to top</a></div></div></footer>
     </>
   );
 }

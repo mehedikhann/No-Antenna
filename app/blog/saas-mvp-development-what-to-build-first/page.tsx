@@ -175,7 +175,8 @@ export default function ArticlePage() {
             <p className="caption-3">NEXT STEP</p>
             <h2>Working out what your first version should be?</h2>
             <p>Tell us the job your product has to do. We will start with the loop and work out the scope from there.</p>
-            <Link className="primary-button button-md" href="/#discussion">Book a strategic discussion</Link>
+            <Link className="primary-button button-md" href="/?service=saas#discussion">Book a strategic discussion</Link>
+            <p><Link href="/saas-development">About our SaaS product development service</Link></p>
           </div>
           <p className="article-signoff">No Antenna. Software built for what comes next.</p>
           <Link className="article-return text-link button-md" href="/blog">Back to all insights</Link>
