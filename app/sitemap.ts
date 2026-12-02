@@ -6,6 +6,9 @@ const siteUrl = "https://www.noantenna.com";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${siteUrl}/` },
+    { url: `${siteUrl}/custom-software-development`, lastModified: "2026-12-02" },
+    { url: `${siteUrl}/saas-development`, lastModified: "2026-12-02" },
+    { url: `${siteUrl}/staff-augmentation`, lastModified: "2026-12-02" },
     { url: `${siteUrl}/web-and-mobile-app-development` },
     { url: `${siteUrl}/work/athlo-club` },
     { url: `${siteUrl}/blog` },

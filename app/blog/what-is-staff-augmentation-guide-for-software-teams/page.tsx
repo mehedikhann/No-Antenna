@@ -184,7 +184,8 @@ export default function ArticlePage() {
             <p className="caption-3">NEXT STEP</p>
             <h2>Thinking about adding people to your team?</h2>
             <p>Tell us the roles, the skills and how long you expect to need them. If another model would suit you better, we will say so.</p>
-            <Link className="primary-button button-md" href="/#discussion">Book a strategic discussion</Link>
+            <Link className="primary-button button-md" href="/?service=staff-augmentation#discussion">Book a strategic discussion</Link>
+            <p><Link href="/staff-augmentation">About our staff augmentation service</Link> · <Link href="/compare/software-agency-vs-freelancer-vs-in-house">Agency vs freelancer vs in-house</Link></p>
           </div>
           <p className="article-signoff">No Antenna. Software built for what comes next.</p>
           <Link className="article-return text-link button-md" href="/blog">Back to all insights</Link>
