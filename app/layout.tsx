@@ -81,8 +81,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
-  title: "No Antenna | Custom Software, SaaS, Websites and Apps",
-  description: "No Antenna builds custom software, SaaS, websites, web and mobile apps, games and animation, with staff augmentation for clients worldwide.",
+  title: "Software Development Company in Dhaka, Bangladesh | No Antenna",
+  description: "No Antenna is a software development company in Dhaka, Bangladesh. Custom software, SaaS, websites, web and mobile apps, games and staff augmentation.",
   openGraph: {
     siteName: "No Antenna",
     locale: "en",
@@ -93,8 +93,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "No Antenna | Custom Software, SaaS, Websites and Apps",
-    description: "Custom software, SaaS, premium websites, web and mobile applications, game development, animated content, and staff augmentation.",
+    title: "Software Development Company in Dhaka, Bangladesh | No Antenna",
+    description: "Custom software, SaaS, premium websites, web and mobile applications, game development, animated content, and staff augmentation from Dhaka, Bangladesh.",
     images: ["/og-image.png"],
   },
   icons: {

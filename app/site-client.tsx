@@ -2,6 +2,7 @@
 
 import { FormEvent, useEffect, useState } from "react";
 import { BracketsCurly, FacebookLogo, InstagramLogo, LightbulbFilament, LinkedinLogo } from "@phosphor-icons/react";
+import { faqs } from "./faqs";
 
 const services = [
   ["01", "Custom Software Development", "Purpose built systems shaped around your operations, workflows, and growth plans.", "Internal platforms · Business tools · Integrations"],
@@ -30,15 +31,6 @@ const technologyGroups = [
     number: "04", title: "Games & animation", detail: "Interactive worlds, real-time visuals, and motion",
     tools: [["Unity", "unity"], ["Unreal Engine", "unrealengine"], ["Blender", "blender"], ["Rive", "rive"], ["Autodesk Maya", "autodeskmaya"], ["Autodesk 3ds Max", "threedsmax"], ["Adobe Creative Cloud", "creative-tools"]],
   },
-];
-
-const faqs = [
-  ["What kind of projects can we discuss?", "We work across custom software, SaaS products, premium website development, web and mobile applications, game development, animated content, and staff augmentation. If your idea crosses more than one category, share the full context in your request."],
-  ["Can you work with a team outside Bangladesh?", "Yes. No Antenna is open to projects from businesses in Bangladesh and international markets. We can discuss a practical communication rhythm for your location and time zone."],
-  ["Do I need a complete specification?", "No. A clear business problem or product idea is enough to begin. We can use the first discussion to understand the goal, users, scope, and immediate decisions."],
-  ["How do you determine scope and pricing?", "We review your objectives, required features, integrations, design needs, and timeline. A proposal and commercial terms can follow once the scope is understood."],
-  ["Can you improve an existing product?", "Yes. Tell us what is working, what is blocking progress, and what you want to change. We can discuss whether a focused improvement or broader rebuild makes sense."],
-  ["What happens after I request a discussion?", "Share a preferred time and a short description of the project. Your slot is a request until we confirm it with you by email."],
 ];
 
 const statement = "Good software starts with a clear understanding of what your business needs to do next.";
@@ -211,7 +203,7 @@ export default function SiteClient() {
             <div className="hero-copy" data-reveal>
               <p className="eyebrow caption-1"><span className="status-dot" /> DIGITAL PRODUCTS, BUILT WITH PURPOSE</p>
               <h1 className="heading-1">Your next idea deserves <span>a stronger build.</span></h1>
-              <p className="body-3 hero-description">No Antenna develops custom software, SaaS products, premium websites, web and mobile apps, games, and animated content. We also help businesses in Bangladesh and beyond expand their teams through staff augmentation.</p>
+              <p className="body-3 hero-description">No Antenna is a software development company in Dhaka, Bangladesh. We build custom software, SaaS products, premium websites, web and mobile apps, games, and animated content, and we help businesses in Bangladesh and beyond expand their teams through staff augmentation.</p>
               <a className="primary-button button-md" href="#discussion">Book a strategic discussion</a>
               <p className="hero-note caption-2">Tell us what you are building. We will start with the right questions.</p>
             </div>
