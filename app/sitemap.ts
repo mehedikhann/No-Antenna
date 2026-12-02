@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/web-and-mobile-app-development` },
     { url: `${siteUrl}/work/athlo-club` },
     { url: `${siteUrl}/blog` },
+    { url: `${siteUrl}/blog/what-is-staff-augmentation-guide-for-software-teams`, lastModified: "2026-12-02" },
     { url: `${siteUrl}/blog/saas-mvp-development-what-to-build-first`, lastModified: "2026-12-01" },
     { url: `${siteUrl}/blog/beyond-the-box-custom-software-business-automation`, lastModified: "2026-11-16" },
     { url: `${siteUrl}/privacy` },
