@@ -435,6 +435,20 @@ img { max-width: 100%; display: block; }
   .article-point { grid-template-columns: 1fr; gap: 8px; }
 }
 
+.blog-index-note { margin: 0 0 28px; font-size: 15px; color: #425a4f; }
+.blog-index-note a { color: #075d57; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Comparison table on /compare pages. */
+.article-body { min-width: 0; }
+.compare-table-wrap { overflow-x: auto; margin: 0 0 34px; border: 1px solid #c3d0c7; border-radius: 12px; background: #f6faf7; }
+.compare-table-wrap:focus-visible { outline: 3px solid #087e73; outline-offset: 2px; }
+.compare-table { width: 100%; min-width: 720px; border-collapse: collapse; font-size: 15px; line-height: 1.55; }
+.compare-table caption { text-align: left; padding: 16px 18px 6px; font-size: 13px; color: #62756d; }
+.compare-table th, .compare-table td { padding: 14px 18px; text-align: left; vertical-align: top; border-top: 1px solid #c3d0c7; }
+.compare-table thead th { color: var(--navy); font-weight: 700; background: #e0ebe6; }
+.compare-table tbody th { color: #102d36; font-weight: 700; width: 20%; }
+.compare-table td { color: #2d3c35; }
+
 /* A direct WhatsApp handoff without collecting messages on the website. */
 .whatsapp-widget { position: fixed; z-index: 80; right: 24px; bottom: 24px; display: flex; flex-direction: column; align-items: flex-end; gap: 14px; font-family: "Manrope", sans-serif; }
 .whatsapp-launch { min-height: 58px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; border: 1px solid #67ddc9; border-radius: 999px; padding: 0 19px; color: white; background: #087e73; box-shadow: 0 12px 28px rgb(0 0 0 / 28%); font-size: 14px; font-weight: 700; transition: transform 300ms var(--curve), background 300ms var(--curve), box-shadow 300ms var(--curve); }
