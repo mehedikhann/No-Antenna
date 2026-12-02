@@ -4,7 +4,7 @@ import ServicePage, { serviceMetadata, type ServicePageProps } from "../service-
 
 const path = "/staff-augmentation";
 const title = "Staff Augmentation for Software Teams | No Antenna";
-const description = "Add software specialists to your team with a clear role and delivery rhythm. No Antenna offers staff augmentation from Dhaka, Bangladesh. Tell us the roles and timeline.";
+const description = "Add a Forward Deployment Engineer, Full Stack Engineer, UI/UX designer or Web & Mobile App Developer to your team. Staff augmentation from Dhaka, Bangladesh.";
 
 export const metadata: Metadata = {
   ...serviceMetadata({ path, title, description }),
@@ -19,6 +19,7 @@ export const metadata: Metadata = {
 
 const faqs: [string, string][] = [
   ["What is staff augmentation?", "It is adding outside specialists to your own team for a period of time. They work on your product and take direction from your people, while the provider that supplied them remains their employer."],
+  ["Which roles can I add to my team?", "We offer four roles: Forward Deployment Engineer, Full Stack Engineer, UI/UX designer and Web & Mobile App Developer. Tell us which one you need, the skills that matter for your product and how long you expect to need them."],
   ["How do I start a staff augmentation engagement with No Antenna?", "Tell us the roles you need, the skills, when you want to start and how long you expect to need them. We talk through the details with you before anything is agreed."],
   ["What does staff augmentation cost?", "This page does not list rates, because they depend on the role and the length of the engagement. We discuss roles, duration and commercial terms with you before anything is agreed, and we put them in writing."],
   ["Who directs the work?", "You do. In staff augmentation you stay in charge of priorities and the result, and the people we supply work inside your team. If you want a provider to take responsibility for a finished product instead, a project engagement or a dedicated team may suit you better."],
@@ -46,13 +47,21 @@ const props: ServicePageProps = {
       <p>No Antenna is a software company in Dhaka that offers staff augmentation: dedicated talent, flexible capacity and integration into your team. You bring a clear need, such as a deadline, a missing skill or a project that has grown, and we help you add people to meet it.</p>
       <p>This is an arrangement where you direct the work. If you would rather hand over a whole product, our <Link href="/custom-software-development">custom software</Link> and <Link href="/saas-development">SaaS</Link> work is organised differently.</p>
     </> },
+    { id: "roles", nav: "Roles", heading: "Roles you can add", content: <>
+      <p>We currently offer four roles. Each is added to your team and takes direction from you.</p>
+      <div className="article-point"><span>01</span><div><h3>Forward Deployment Engineer</h3><p>An engineer who works close to your team and your product, helping get software working in your own setting.</p></div></div>
+      <div className="article-point"><span>02</span><div><h3>Full Stack Engineer</h3><p>Front-end and back-end development on your product.</p></div></div>
+      <div className="article-point"><span>03</span><div><h3>UI/UX designer</h3><p>Interface and experience design for web and mobile products.</p></div></div>
+      <div className="article-point"><span>04</span><div><h3>Web &amp; Mobile App Developer</h3><p>Building and maintaining web and mobile apps.</p></div></div>
+      <p>Need a role that is not listed? Ask. We will tell you plainly whether we can help.</p>
+    </> },
     { id: "is-it-right", nav: "Is it right for you", heading: "When it fits, and when it does not", content: <>
       <p><strong>It tends to fit</strong> when you already have a team and someone who can lead it, the roadmap is clear, and you need extra hands or a specific skill for a period.</p>
       <p><strong>It may not fit</strong> when nobody on your side can direct engineers, or when the need is small enough for a single freelancer. Our guide, <Link href="/blog/what-is-staff-augmentation-guide-for-software-teams">What Is Staff Augmentation?</Link>, goes through how the model works, how it differs from outsourcing and hiring, and the risks to plan for. For the wider choice, see <Link href="/compare/software-agency-vs-freelancer-vs-in-house">agency vs freelancer vs in-house</Link>.</p>
     </> },
     { id: "what-to-tell-us", nav: "What to tell us", heading: "What to tell us", content: <>
       <ul>
-        <li>The roles you need, and the skills each one must have.</li>
+        <li>Which of the four roles you need, and the skills that matter for your product.</li>
         <li>The work they will start with.</li>
         <li>When you want to begin, and how long you expect to need them.</li>
         <li>The tools your team uses.</li>
