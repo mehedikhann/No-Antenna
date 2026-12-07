@@ -154,7 +154,6 @@ export default function SiteClient() {
       if (fields.website) {
         form.reset();
         setFormState("success");
-        trackEvent("generate_lead", { service: String(fields.service || "not_selected") });
         return;
       }
       const response = await fetch("https://formsubmit.co/ajax/antennano@gmail.com", {
@@ -181,6 +180,7 @@ export default function SiteClient() {
       }
       form.reset();
       setFormState("success");
+      trackEvent("generate_lead", { service: String(fields.service || "not_selected") });
     } catch (error) {
       setFormState("error");
       setFormError(error instanceof Error ? error.message : "The request could not be sent.");
