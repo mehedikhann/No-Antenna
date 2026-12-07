@@ -4,7 +4,7 @@ import ServicePage, { serviceMetadata, type ServicePageProps } from "../service-
 
 const path = "/custom-software-development";
 const title = "Custom Software Development Company in Bangladesh | No Antenna";
-const description = "No Antenna builds custom software for businesses in Bangladesh and abroad: internal platforms, business tools and integrations shaped around how you work. Start with a discussion.";
+const description = "No Antenna builds custom software for businesses in Bangladesh and abroad: internal platforms, business tools and integrations. Start with a discussion.";
 
 export const metadata: Metadata = {
   ...serviceMetadata({ path, title, description }),

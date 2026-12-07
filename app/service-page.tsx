@@ -122,9 +122,13 @@ export default function ServicePage(p: ServicePageProps) {
         </aside>
 
         <div className="article-body">
-          {p.sections.map((s) => <section key={s.id} aria-labelledby={`${s.id}-h`}>
+          {p.sections.map((s, i) => <section key={s.id} aria-labelledby={`${s.id}-h`}>
             <h2 id={s.id}><span id={`${s.id}-h`}>{s.heading}</span></h2>
             {s.content}
+            {i === 1 && <aside className="service-inline-cta" aria-label="Book a discussion">
+              <p>Ready to talk it through? Share a preferred time and we reply by email to confirm.</p>
+              <Link className="primary-button button-md" href={formHref}>Book a strategic discussion</Link>
+            </aside>}
           </section>)}
 
           <h2 id="faq">Frequently asked questions</h2>
@@ -135,6 +139,7 @@ export default function ServicePage(p: ServicePageProps) {
             <h2>{p.ctaHeading}</h2>
             <p>{p.ctaText}</p>
             <Link className="primary-button button-md" href={formHref}>Book a strategic discussion</Link>
+            <p className="service-contact-alt">Prefer to reach us directly? <a href="mailto:contact@noantenna.com">contact@noantenna.com</a> · <a href="tel:+8801886500133">+880 1886 500133</a> · <a href="https://wa.me/8801886500133" rel="noopener noreferrer" target="_blank">WhatsApp</a>. Open every day, 9:00 AM to 7:00 PM (GMT+6).</p>
           </div>
           <p className="article-signoff">No Antenna. Software built for what comes next.</p>
           <Link className="article-return text-link button-md" href="/">Back to No Antenna</Link>

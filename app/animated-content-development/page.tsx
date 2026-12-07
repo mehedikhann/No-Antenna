@@ -3,7 +3,7 @@ import Link from "next/link";
 import ServicePage, { serviceMetadata, type ServicePageProps } from "../service-page";
 
 const path = "/animated-content-development";
-const title = "Animated Content and Explainer Video Company in Bangladesh | No Antenna";
+const title = "Animation & Explainer Video Company in Bangladesh | No Antenna";
 const description = "No Antenna produces animated explainers, brand motion and digital content that explain products, tell stories and bring ideas to life. Based in Dhaka, Bangladesh.";
 
 export const metadata: Metadata = {
