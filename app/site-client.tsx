@@ -130,7 +130,7 @@ export default function SiteClient() {
 
   useEffect(() => {
     // Service pages link here with ?service=<slug>#discussion so the form arrives preselected.
-    const slugs: Record<string, string> = { "custom-software": "Custom Software Development", saas: "SaaS Product Development", "staff-augmentation": "Staff Augmentation", website: "Premium Website Development", game: "Game Development", animation: "Animated Content Development" };
+    const slugs: Record<string, string> = { "custom-software": "Custom Software Development", saas: "SaaS Product Development", "staff-augmentation": "Staff Augmentation", website: "Premium Website Development", apps: "Web & Mobile Apps Development", game: "Game Development", animation: "Animated Content Development" };
     const label = slugs[new URLSearchParams(window.location.search).get("service") ?? ""];
     const select = document.querySelector<HTMLSelectElement>('select[name="service"]');
     if (label && select) select.value = label;

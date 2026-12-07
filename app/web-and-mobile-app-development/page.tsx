@@ -138,6 +138,11 @@ export default function WebAndMobileAppDevelopment() {
           both, integrations with other systems, design needs, and the timeline.
         </p>
 
+        <p className="body-3">
+          Want the longer version? Read <Link href="/blog/app-development-cost-in-bangladesh">How Much Does App
+          Development Cost in Bangladesh?</Link> for what to budget on top of the build and how to compare quotes.
+        </p>
+
         <h2 className="heading-5">What we build</h2>
         <p className="body-3">
           Connected experiences for customers, teams, and the work between them: web apps, mobile apps, and

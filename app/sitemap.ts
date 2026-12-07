@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/blog` },
     { url: `${siteUrl}/compare/software-agency-vs-freelancer-vs-in-house`, lastModified: "2026-12-02" },
     { url: `${siteUrl}/blog/what-is-staff-augmentation-guide-for-software-teams`, lastModified: "2026-12-02" },
+    { url: `${siteUrl}/blog/app-development-cost-in-bangladesh`, lastModified: "2026-12-07" },
     { url: `${siteUrl}/blog/saas-mvp-development-what-to-build-first`, lastModified: "2026-12-01" },
     { url: `${siteUrl}/blog/beyond-the-box-custom-software-business-automation`, lastModified: "2026-11-16" },
     { url: `${siteUrl}/privacy` },
