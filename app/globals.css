@@ -492,3 +492,10 @@ img { max-width: 100%; display: block; }
 .footer-services { display: flex; flex-wrap: wrap; gap: 10px 24px; padding-top: 32px; padding-bottom: 24px; }
 .footer-services a { color: #a2aea5; text-decoration: none; }
 .footer-services a:hover { color: var(--teal); }
+
+/* Mid-page and closing contact options on service pages. */
+.service-landing .service-inline-cta { margin: 28px 0 8px; padding: 22px 24px; border: 1px solid #cfdad6; border-left: 4px solid var(--teal, #00a99d); border-radius: 12px; background: #f6faf8; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; }
+.service-landing .service-inline-cta p { margin: 0; max-width: 460px; }
+.service-landing .service-contact-alt { margin: 20px 0 0; font-size: 15px; line-height: 1.7; }
+.service-landing .article-cta .service-contact-alt { margin-top: 28px; color: #c2d3ca; }
+.service-landing .article-cta .service-contact-alt a { color: #7fe3d5; text-decoration: underline; text-underline-offset: 3px; }

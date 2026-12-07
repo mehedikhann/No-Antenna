@@ -6,13 +6,14 @@ const path = "/web-and-mobile-app-development";
 
 const title = "Web and Mobile App Development from $500 to $10,000 | No Antenna";
 const description =
-  "No Antenna builds web apps, mobile apps, and customer portals for businesses in Bangladesh and abroad. Projects typically range from $500 to $10,000 USD, with the same pricing for every client.";
+  "Web and mobile apps for businesses in Bangladesh and abroad. Projects typically range from $500 to $10,000 USD, with the same pricing for every client.";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: path },
-  openGraph: { title, description, url: path, type: "website" },
+  openGraph: { title, description, url: path, type: "website", images: [`${siteUrl}/og-image.png`] },
+  twitter: { card: "summary_large_image", title, description, images: [`${siteUrl}/og-image.png`] },
 };
 
 const tiers = [
