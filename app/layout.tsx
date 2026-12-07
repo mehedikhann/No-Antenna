@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import WhatsAppWidget from "./whatsapp-widget";
+import Analytics from "./analytics";
 
 const siteUrl = "https://www.noantenna.com";
 
@@ -114,7 +115,7 @@ export default function RootLayout({
     <html lang="en">
       <body className="antialiased">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd).replace(/</g, "\\u003c") }} />
-        {children}<WhatsAppWidget />
+        {children}<WhatsAppWidget /><Analytics />
       </body>
     </html>
   );

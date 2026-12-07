@@ -10,10 +10,13 @@ export default function Privacy() {
       <h1 className="heading-2">Privacy notice</h1>
       <p className="body-3">When you request a strategic discussion, we collect the information you enter: your name, email, company, location category, service interest, project description, and preferred time. We use it to review your inquiry and respond to you.</p>
       <h2 className="heading-5">How your inquiry is handled</h2>
-      <p className="body-3">Your inquiry is sent through FormSubmit to antennano@gmail.com so our team can respond. FormSubmit may retain submissions for up to 30 days. We do not publish your inquiry or use it as a testimonial. The website does not currently use advertising cookies or analytics trackers.</p>
+      <p className="body-3">Your inquiry is sent through FormSubmit to antennano@gmail.com so our team can respond. FormSubmit may retain submissions for up to 30 days. We do not publish your inquiry or use it as a testimonial.</p>
+      <h2 className="heading-5">Analytics and cookies</h2>
+      <p className="body-3">If you choose Accept on the cookie notice, we use Google Analytics 4 to understand how visitors use this website, for example which pages are viewed and whether an inquiry is sent. Google Analytics sets cookies named _ga and _ga_ followed by an identifier, and receives your IP address together with device and page-view information. We do not send your name, email address or the text of your inquiry to Google Analytics. We do not use advertising cookies, and we have turned off Google signals and ad personalization.</p>
+      <p className="body-3">If you choose Decline, or make no choice, Google Analytics is not loaded and no analytics cookies are set. You can change your choice at any time with “Cookie settings” in the footer of the home page. Choosing Decline after accepting also removes the analytics cookies this site can access. Google processes analytics data under its own terms.</p>
       <h2 className="heading-5">Questions or deletion requests</h2>
       <p className="body-3">Email <a href="mailto:antennano@gmail.com">antennano@gmail.com</a> to ask about your submitted information or request its removal. Include the email address used in your inquiry so we can locate it.</p>
-      <p className="body-6 legal-note">This notice describes the current website inquiry form. It should be reviewed before public launch if the data handling process changes.</p>
+      <p className="body-6 legal-note">Last updated December 7, 2026. This notice describes the current website inquiry form and analytics. It should be reviewed before public launch if the data handling process changes.</p>
     </div>
   </main>;
 }

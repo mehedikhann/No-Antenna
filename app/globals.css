@@ -499,3 +499,14 @@ img { max-width: 100%; display: block; }
 .service-landing .service-contact-alt { margin: 20px 0 0; font-size: 15px; line-height: 1.7; }
 .service-landing .article-cta .service-contact-alt { margin-top: 28px; color: #c2d3ca; }
 .service-landing .article-cta .service-contact-alt a { color: #7fe3d5; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Analytics consent notice and footer link. */
+.cookie-banner { position: fixed; left: 16px; bottom: 16px; z-index: 90; max-width: 420px; padding: 18px 20px; border-radius: 14px; background: #101a17; color: #e6eae6; border: 1px solid rgb(255 255 255 / 18%); box-shadow: 0 18px 48px rgb(0 0 0 / 35%); font-size: 14px; line-height: 1.55; }
+.cookie-banner p { margin: 0 0 14px; }
+.cookie-banner a { color: #7fe3d5; text-decoration: underline; text-underline-offset: 3px; }
+.cookie-banner-actions { display: flex; gap: 10px; }
+.cookie-btn { flex: 1; min-height: 40px; padding: 0 16px; border-radius: 10px; border: 1px solid rgb(255 255 255 / 40%); background: transparent; color: #f7faf7; font: inherit; font-weight: 600; cursor: pointer; }
+.cookie-btn:hover { background: rgb(255 255 255 / 10%); }
+.cookie-settings-link { background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; }
+.cookie-settings-link:hover { text-decoration: underline; }
+@media (max-width: 640px) { .cookie-banner { left: 12px; right: 12px; bottom: 92px; max-width: none; } }
