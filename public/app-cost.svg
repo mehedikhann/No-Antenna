@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1143" width="2048" height="1143" role="img" aria-label="Diagram of No Antenna's two published app price tiers, Starter from $500 to $3,000 and Full product from $3,001 to $10,000, and the five things that move the price">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f1f1f"/><stop offset="1" stop-color="#141414"/></linearGradient>
+    <linearGradient id="tealFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#26d4c2" stop-opacity="0.9"/><stop offset="1" stop-color="#26d4c2" stop-opacity="0.15"/></linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity="0.028" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="2048" height="1143" fill="url(#bg)"/>
+  <rect width="2048" height="1143" fill="url(#grid)"/>
+  <rect x="0" y="0" width="2048" height="4" fill="url(#tealFade)"/>
+  <g font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="120" y="152" fill="#26d4c2" font-size="26" font-weight="700" letter-spacing="6">NO ANTENNA / APP PRICING</text>
+    <text x="120" y="248" fill="#f7faf7" font-size="74" font-weight="700">What an app costs, and why</text>
+    <text x="120" y="310" fill="#b7c0ba" font-size="30">Published tiers for web and mobile apps. Prices in US dollars, the same for every client.</text>
+
+    <rect x="120" y="376" width="860" height="300" rx="22" fill="#26d4c2" fill-opacity="0.07" stroke="#26d4c2" stroke-opacity="0.75" stroke-width="2"/>
+    <text x="168" y="442" fill="#26d4c2" font-size="22" font-weight="700" letter-spacing="4">STARTER</text>
+    <text x="168" y="524" fill="#f7faf7" font-size="64" font-weight="700">$500 to $3,000</text>
+    <text x="168" y="584" fill="#e6eae6" font-size="27">A small, focused app with a few core features.</text>
+
+    <rect x="1008" y="376" width="920" height="300" rx="22" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2"/>
+    <text x="1056" y="442" fill="#b7c0ba" font-size="22" font-weight="700" letter-spacing="4">FULL PRODUCT</text>
+    <text x="1056" y="524" fill="#f7faf7" font-size="64" font-weight="700">$3,001 to $10,000</text>
+    <text x="1056" y="584" fill="#e6eae6" font-size="27">Multi-feature, web and mobile together, or integrations.</text>
+
+    <text x="120" y="770" fill="#26d4c2" font-size="22" font-weight="700" letter-spacing="4">FIVE THINGS THAT MOVE THE PRICE</text>
+    <g fill="#e6eae6" font-size="28">
+      <rect x="120" y="810" width="352" height="120" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/><text x="148" y="880">Features and screens</text>
+      <rect x="492" y="810" width="352" height="120" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/><text x="520" y="880">Web, mobile or both</text>
+      <rect x="864" y="810" width="352" height="120" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/><text x="892" y="880">Integrations</text>
+      <rect x="1236" y="810" width="352" height="120" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/><text x="1264" y="880">Design needs</text>
+      <rect x="1608" y="810" width="320" height="120" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/><text x="1636" y="880">Timeline</text>
+    </g>
+    <text x="120" y="1040" fill="#8c9990" font-size="24">Store fees and running costs are separate. See the article for what to budget on top.</text>
+  </g>
+</svg>
