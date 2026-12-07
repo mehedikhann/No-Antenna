@@ -51,6 +51,7 @@ export default function SiteClient() {
   const [introStage, setIntroStage] = useState<"visible" | "exiting" | "done">("visible");
   const [formState, setFormState] = useState<"idle" | "sending" | "success" | "error">("idle");
   const [formError, setFormError] = useState("");
+  const [emailFallback, setEmailFallback] = useState("mailto:antennano@gmail.com");
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   useEffect(() => {
@@ -151,6 +152,13 @@ export default function SiteClient() {
     setFormError("");
     try {
       const fields = Object.fromEntries(new FormData(form).entries());
+      const emailBody = [
+        `Name: ${fields.name || ""}`, `Work email: ${fields.email || ""}`,
+        `Company: ${fields.company || "Not provided"}`, `Location: ${fields.market || ""}`,
+        `Service: ${fields.service || ""}`, `Preferred time: ${fields.availability || ""}`,
+        "", "Project details:", String(fields.brief || ""),
+      ].join("\n");
+      setEmailFallback(`mailto:antennano@gmail.com?subject=${encodeURIComponent("New No Antenna strategic discussion request")}&body=${encodeURIComponent(emailBody)}`);
       if (fields.website) {
         form.reset();
         setFormState("success");
@@ -344,10 +352,7 @@ export default function SiteClient() {
         <section className="discussion-section light-section" id="discussion" aria-labelledby="discussion-heading">
           <div className="container discussion-grid"><div className="discussion-copy" data-reveal><p className="section-label caption-3">08 / LET US TALK</p><h2 id="discussion-heading" className="heading-2">Let us make the first conversation count.</h2><p className="body-3">Tell us what you want to build or improve. Share a preferred time, and we will follow up to confirm the discussion by email.</p><div className="contact-box"><span className="caption-3">PREFER EMAIL OR PHONE?</span><a className="title-2" href="mailto:contact@noantenna.com">contact@noantenna.com</a><a className="title-2" href="tel:+8801886500133">+880 1886 500133</a><p className="contact-box-meta caption-2">Dhaka, Bangladesh · Open every day, 9:00 AM to 7:00 PM (GMT+6)</p></div></div>
             <div className="form-card" data-reveal><div className="form-heading"><span className="caption-3">STRATEGIC DISCUSSION</span><h3 className="heading-5">Request a time to talk.</h3><p className="body-6">A requested time is confirmed only when we reply by email.</p></div>
-              {formState === "success" ? <div className="form-success" role="status"><span className="success-mark">✓</span><h4 className="heading-6">Your request was sent.</h4><p className="body-3">Thank you. We will review the details and contact you by email to confirm a time.</p><button type="button" className="text-link button-md" onClick={() => setFormState("idle")}>Send another request</button></div> : <form onSubmit={submitInquiry} action="https://formsubmit.co/antennano@gmail.com" method="POST">
-                <input type="hidden" name="_subject" value="New No Antenna strategic discussion request" />
-                <input type="hidden" name="_template" value="table" />
-                <input type="hidden" name="_url" value="https://www.noantenna.com/" />
+              {formState === "success" ? <div className="form-success" role="status"><span className="success-mark">✓</span><h4 className="heading-6">Your request was sent.</h4><p className="body-3">Thank you. We will review the details and contact you by email to confirm a time.</p><button type="button" className="text-link button-md" onClick={() => setFormState("idle")}>Send another request</button></div> : <form onSubmit={submitInquiry}>
                 <div className="form-row"><label className="form-field"><span className="body-4">Your name *</span><input name="name" type="text" autoComplete="name" maxLength={100} required placeholder="Your full name" /></label><label className="form-field"><span className="body-4">Work email *</span><input name="email" type="email" autoComplete="email" maxLength={160} required placeholder="you@company.com" /></label></div>
                 <div className="form-row"><label className="form-field"><span className="body-4">Company</span><input name="company" type="text" autoComplete="organization" maxLength={120} placeholder="Company or project name" /></label><label className="form-field"><span className="body-4">Location *</span><select name="market" defaultValue="" required><option value="" disabled>Select a location</option><option value="Bangladesh">Bangladesh</option><option value="International">Outside Bangladesh</option></select></label></div>
                 <label className="form-field"><span className="body-4">What are you planning? *</span><select name="service" defaultValue="" required><option value="" disabled>Select a service</option>{services.map((service) => <option key={service[0]} value={service[1]}>{service[1]}</option>)}<option value="Not sure yet">Not sure yet</option></select></label>
@@ -355,7 +360,7 @@ export default function SiteClient() {
                 <label className="form-field"><span className="body-4">Preferred date, time, and time zone *</span><input name="availability" type="text" maxLength={180} required placeholder="For example, Tuesday afternoon, Bangladesh time" /></label>
                 <label className="consent-field body-6"><input type="checkbox" name="consent" value="yes" required /><span>I agree that No Antenna may use these details to respond to my inquiry. See the <a href="/privacy">privacy notice</a>.</span></label>
                 <div className="honeypot" aria-hidden="true"><label>Website <input name="website" type="text" tabIndex={-1} autoComplete="off" /></label></div>
-                {formState === "error" && <div className="form-error body-6" role="alert"><p>{formError} You can also email <a href="mailto:contact@noantenna.com">contact@noantenna.com</a>.</p><button type="button" className="text-link button-md" onClick={(event) => { const directForm = event.currentTarget.form; if (directForm?.reportValidity()) directForm.submit(); }}>Try direct form submission</button></div>}
+                {formState === "error" && <div className="form-error body-6" role="alert"><p>{formError} Your details are still here.</p><a className="text-link button-md" href={emailFallback}>Open a prefilled email to send your request</a></div>}
                 <button className="primary-button button-md form-button" type="submit" disabled={formState === "sending"}>{formState === "sending" ? "Sending request…" : "Request a discussion"}</button>
               </form>}
             </div>
