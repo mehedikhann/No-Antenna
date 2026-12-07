@@ -24,7 +24,7 @@ export default function WhatsAppWidget() {
   return <div className="whatsapp-widget">
     {open && <section className="whatsapp-panel" id="whatsapp-panel" aria-label="Contact No Antenna on WhatsApp">
       <div className="whatsapp-panel-head">
-        <span className="whatsapp-panel-mark"><img src="/no-antenna-mark-white.png" alt="" /></span>
+        <span className="whatsapp-panel-mark"><img src="/no-antenna-mark-white.webp" alt="" /></span>
         <div><strong>No Antenna</strong><span><WhatsappLogo size={18} weight="fill" aria-hidden="true" /> We&apos;re here to help</span></div>
         <button type="button" className="whatsapp-close" aria-label="Close WhatsApp panel" onClick={() => setOpen(false)}><X size={22} weight="bold" /></button>
       </div>
