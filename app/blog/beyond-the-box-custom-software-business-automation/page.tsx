@@ -42,7 +42,7 @@ export default function ArticlePage() {
         <Link className="article-back caption-1" href="/blog">All insights</Link>
         <div className="article-heading"><p className="caption-3">CUSTOM SOFTWARE / BUSINESS AUTOMATION</p><h1>{title}</h1><p className="article-deck">Stop bending your business to fit generic tools. Build a system that supports the way your team actually works.</p><div className="article-byline"><span>By No Antenna</span><span aria-hidden="true">·</span><time dateTime="2026-11-16">November 16, 2026</time></div></div>
       </div></header>
-      <figure className="article-cover container"><img src="/business-automation.jpg" alt="Illustration of connected dashboards and business workflows across analytics, communication, operations, finance, and marketing" /><figcaption>Connected systems can turn isolated tasks into a clearer workflow.</figcaption></figure>
+      <figure className="article-cover container"><img src="/business-automation.webp" alt="Illustration of connected dashboards and business workflows across analytics, communication, operations, finance, and marketing" /><figcaption>Connected systems can turn isolated tasks into a clearer workflow.</figcaption></figure>
       <div className="article-layout container">
         <aside className="article-aside" aria-label="Article sections"><span className="caption-3">IN THIS ARTICLE</span><nav><a href="#limits">The limits</a><a href="#custom-automation">Custom automation</a><a href="#long-game">The long game</a></nav></aside>
         <div className="article-body">

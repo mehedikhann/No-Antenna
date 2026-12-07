@@ -191,7 +191,7 @@ export default function SiteClient() {
         <div className={"site-intro " + (introStage === "exiting" ? "is-exiting" : "")} role="status" aria-label="No Antenna introduction">
           <div className="intro-content">
             <p className="intro-overline caption-3">NO ANTENNA / DIGITAL PRODUCTS</p>
-            <div className="intro-mark"><img src="/no-antenna-mark-white.png" alt="" /></div>
+            <div className="intro-mark"><img src="/no-antenna-mark-white.webp" alt="" /></div>
             <p className="intro-message heading-6">Thinking clearly. Building well.</p>
             <div className="intro-sequence caption-3" aria-hidden="true"><span>UNDERSTAND</span><span>SHAPE</span><span>BUILD</span></div>
             <div className="intro-progress" aria-hidden="true"><span /></div>
@@ -201,7 +201,7 @@ export default function SiteClient() {
       <a className="skip-link" href="#main">Skip to content</a>
       <header className="site-header">
         <nav className="nav-shell" aria-label="Main navigation">
-          <a className="brand" href="#top" aria-label="No Antenna home" onClick={() => setMenuOpen(false)}><img src="/no-antenna-wordmark.png" alt="No Antenna" /></a>
+          <a className="brand" href="#top" aria-label="No Antenna home" onClick={() => setMenuOpen(false)}><img src="/no-antenna-wordmark.webp" alt="No Antenna" /></a>
           <div className="desktop-links"><a href="#services">Services</a><a href="#product">Our product</a><a href="#approach">Approach</a><a href="#about">About</a><a href="/blog">Blog</a><a href="#faq">FAQ</a></div>
           <a className="nav-cta button-sm" href="#discussion">Book a discussion</a>
           <button className={"menu-toggle " + (menuOpen ? "is-open" : "")} type="button" aria-label={menuOpen ? "Close menu" : "Open menu"} aria-expanded={menuOpen} aria-controls="mobile-menu" onClick={() => setMenuOpen(!menuOpen)}><span /><span /></button>
@@ -292,7 +292,7 @@ export default function SiteClient() {
               <span className="caption-3">FEATURED PRODUCT / 001</span>
               <a className="athlo-feature" href="https://www.athlo.club/" target="_blank" rel="noopener noreferrer" aria-label="Visit www.athlo.club">
                 <span className="athlo-motion-ring" aria-hidden="true" />
-                <span className="athlo-logo-card"><img src="/athlo-club-logo.png" alt="Athlo Club, The Game is Always On" /></span>
+                <span className="athlo-logo-card"><img src="/athlo-club-logo.webp" alt="Athlo Club, The Game is Always On" /></span>
                 <span className="athlo-address button-md">www.athlo.club</span>
               </a>
               <div className="product-visual-footer"><span>ATHLO CLUB · THE GAME IS ALWAYS ON</span></div>
@@ -305,7 +305,7 @@ export default function SiteClient() {
             <p className="section-label caption-3">A SIMPLE PRINCIPLE</p>
             <div className="statement-content">
               <p className="heading-3 statement-copy">{statement.split(" ").map((word, i) => <span className="statement-word" key={i}>{word} </span>)}</p>
-              <div className="statement-mark" aria-hidden="true"><span className="statement-ring" /><img src="/no-antenna-mark.png" alt="" /></div>
+              <div className="statement-mark" aria-hidden="true"><span className="statement-ring" /><img src="/no-antenna-mark.webp" alt="" /></div>
             </div>
             <div className="statement-rule"><span>CLARITY BEFORE CODE</span><span>NO ANTENNA</span></div>
           </div>
@@ -361,7 +361,7 @@ export default function SiteClient() {
           </div>
         </section>
       </main>
-      <footer className="site-footer"><div className="container footer-top"><div><a className="footer-brand" href="#top" aria-label="No Antenna home"><img src="/no-antenna-wordmark.png" alt="No Antenna" /></a><p className="body-6">Software built for what comes next.</p></div><div className="footer-contact"><div className="footer-nap"><a className="footer-email title-2" href="mailto:contact@noantenna.com">contact@noantenna.com</a><a className="footer-phone title-2" href="tel:+8801886500133">+880 1886 500133</a><p className="footer-hours caption-2">Dhaka, Bangladesh · Open every day, 9:00 AM to 7:00 PM (GMT+6)</p></div><nav className="footer-social" aria-label="Social media"><a href="https://web.facebook.com/noantenna1/" target="_blank" rel="noopener noreferrer"><FacebookLogo size={20} weight="fill" aria-hidden="true" />Facebook</a><a href="https://www.linkedin.com/company/noantenna/" target="_blank" rel="noopener noreferrer"><LinkedinLogo size={20} weight="fill" aria-hidden="true" />LinkedIn</a><a href="https://www.instagram.com/no.antenna" target="_blank" rel="noopener noreferrer"><InstagramLogo size={20} weight="regular" aria-hidden="true" />Instagram</a></nav></div></div><nav className="container footer-services caption-5" aria-label="Services"><a href="/custom-software-development">Custom software</a><a href="/saas-development">SaaS development</a><a href="/staff-augmentation">Staff augmentation</a><a href="/premium-website-development">Websites</a><a href="/game-development">Games</a><a href="/animated-content-development">Animation</a><a href="/web-and-mobile-app-development">Web &amp; mobile apps</a></nav><div className="container footer-bottom caption-5"><span>© 2026 No Antenna</span><span>Dhaka, Bangladesh · Working globally</span><div><a href="/blog">Blog</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="#top">Back to top</a></div></div></footer>
+      <footer className="site-footer"><div className="container footer-top"><div><a className="footer-brand" href="#top" aria-label="No Antenna home"><img src="/no-antenna-wordmark.webp" alt="No Antenna" /></a><p className="body-6">Software built for what comes next.</p></div><div className="footer-contact"><div className="footer-nap"><a className="footer-email title-2" href="mailto:contact@noantenna.com">contact@noantenna.com</a><a className="footer-phone title-2" href="tel:+8801886500133">+880 1886 500133</a><p className="footer-hours caption-2">Dhaka, Bangladesh · Open every day, 9:00 AM to 7:00 PM (GMT+6)</p></div><nav className="footer-social" aria-label="Social media"><a href="https://web.facebook.com/noantenna1/" target="_blank" rel="noopener noreferrer"><FacebookLogo size={20} weight="fill" aria-hidden="true" />Facebook</a><a href="https://www.linkedin.com/company/noantenna/" target="_blank" rel="noopener noreferrer"><LinkedinLogo size={20} weight="fill" aria-hidden="true" />LinkedIn</a><a href="https://www.instagram.com/no.antenna" target="_blank" rel="noopener noreferrer"><InstagramLogo size={20} weight="regular" aria-hidden="true" />Instagram</a></nav></div></div><nav className="container footer-services caption-5" aria-label="Services"><a href="/custom-software-development">Custom software</a><a href="/saas-development">SaaS development</a><a href="/staff-augmentation">Staff augmentation</a><a href="/premium-website-development">Websites</a><a href="/game-development">Games</a><a href="/animated-content-development">Animation</a><a href="/web-and-mobile-app-development">Web &amp; mobile apps</a></nav><div className="container footer-bottom caption-5"><span>© 2026 No Antenna</span><span>Dhaka, Bangladesh · Working globally</span><div><a href="/blog">Blog</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="#top">Back to top</a></div></div></footer>
     </>
   );
 }
