@@ -154,36 +154,32 @@ export default function SiteClient() {
       if (fields.website) {
         form.reset();
         setFormState("success");
-        trackEvent("generate_lead", { service: String(fields.service || "not_selected") });
         return;
       }
-      const response = await fetch("https://formsubmit.co/ajax/antennano@gmail.com", {
+      const response = await fetch("/api/inquiries", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           name: fields.name,
           email: fields.email,
-          company: fields.company || "Not provided",
-          location: fields.market,
+          company: fields.company,
+          market: fields.market,
           service: fields.service,
-          project_details: fields.brief,
-          preferred_date_time_and_time_zone: fields.availability,
-          _subject: "New No Antenna strategic discussion request",
-          _template: "table",
-          _captcha: "false",
-          _honey: "",
-          _url: window.location.href,
+          brief: fields.brief,
+          availability: fields.availability,
+          consent: fields.consent,
         }),
       });
-      const result = await response.json() as { success?: boolean | string; message?: string };
-      if (!response.ok || String(result.success) !== "true") {
-        throw new Error(typeof result.message === "string" ? result.message.slice(0, 200) : "The request could not be delivered. Please try again.");
+      const result = await response.json().catch(() => null) as { ok?: boolean; error?: string } | null;
+      if (!response.ok || result?.ok !== true) {
+        throw new Error(result?.error || "The request could not be delivered. Please try again.");
       }
       form.reset();
       setFormState("success");
+      trackEvent("generate_lead", { service: String(fields.service || "not_selected") });
     } catch (error) {
       setFormState("error");
-      setFormError(error instanceof Error ? error.message : "The request could not be sent.");
+      setFormError(error instanceof Error && error.message !== "Failed to fetch" ? error.message : "We could not connect to the form service. Please try again.");
     }
   }
 

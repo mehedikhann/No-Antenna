@@ -12,9 +12,7 @@ This repository contains the No Antenna website, built with Next.js. There is no
 
 ## Contact form
 
-The live strategic discussion form (`app/site-client.tsx`) posts directly from the browser to FormSubmit, which emails each request to `antennano@gmail.com`. This matches the privacy notice (`app/privacy/page.tsx`). No server variables are needed for it to work.
-
-`app/api/inquiries/route.ts` is an unused alternative that sends requests through Resend to `contact@noantenna.com`. It is not called by the site. To switch to it later, point the form's `fetch` call at `/api/inquiries`, set `RESEND_API_KEY` and `INQUIRY_FROM_EMAIL` (a sender on a domain verified in Resend) in Vercel, and update the privacy notice to match.
+The strategic discussion form posts to the same-origin `/api/inquiries` route. The server validates the request and forwards it to FormSubmit for delivery to `antennano@gmail.com`. No Vercel environment variables are required for this form. FormSubmit requires activation by the recipient email address before it will forward submissions; confirm the activation message in that mailbox if delivery reports a setup problem.
 
 ## Local development
 
@@ -30,8 +28,8 @@ Open `http://localhost:3000`. Check the production build with `pnpm build`.
 ## Source layout
 
 - `app/page.tsx`, `app/site-client.tsx`, and `app/globals.css`: page, interactions, animation, and styles.
-- `app/api/inquiries/route.ts`: unused Resend-based form handler (see Contact form).
+- `app/api/inquiries/route.ts`: validates and forwards form submissions to FormSubmit.
 - `public/`: logos, social image, and favicon.
 - `app/privacy/page.tsx`, `app/terms/page.tsx`: legal pages.
 
-Some `worker/`, `db/`, `drizzle/`, and `scripts/` files are retained from the original ChatGPT Sites source. The Vercel Next.js build does not run them. The existing hosted Site remains a separate deployment; this repository's form uses email delivery in place of its Cloudflare D1 database.
+Some `worker/`, `db/`, `drizzle/`, and `scripts/` files are retained from the original ChatGPT Sites source. The Vercel Next.js build does not run them. The existing hosted Site remains a separate deployment. Both form endpoints forward inquiries for email delivery.
