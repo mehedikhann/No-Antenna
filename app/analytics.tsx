@@ -3,7 +3,8 @@
 import Script from "next/script";
 import { useCallback, useEffect, useState } from "react";
 
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+// Measurement IDs are public. NEXT_PUBLIC_GA_ID can override this value in Vercel.
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-7Z5QP3LLVG";
 const STORAGE_KEY = "na-analytics-consent";
 const OPEN_EVENT = "na-cookie-settings";
 
