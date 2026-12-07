@@ -1,4 +1,4 @@
-export const runtime = "nodejs";
+export const runtime = "edge";
 
 const allowedMarkets = new Set(["Bangladesh", "International"]);
 const allowedServices = new Set([
@@ -35,6 +35,31 @@ export async function POST(request: Request) {
 
     if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !allowedMarkets.has(market) || !allowedServices.has(service) || brief.length < 15 || !availability || !consent) {
       return Response.json({ error: "Please complete the required fields with a valid email address." }, { status: 400 });
+    }
+
+    const resendKey = process.env.RESEND_API_KEY;
+    const fromEmail = process.env.INQUIRY_FROM_EMAIL;
+    if (resendKey && fromEmail) {
+      const text = [
+        "New strategic discussion request", "", `Name: ${name}`, `Work email: ${email}`,
+        `Company: ${company || "Not provided"}`, `Location: ${market}`, `Service: ${service}`,
+        `Preferred time: ${availability}`, "", "Project details:", brief,
+      ].join("\n");
+      const delivery = await fetch("https://api.resend.com/emails", {
+        method: "POST",
+        headers: { Authorization: `Bearer ${resendKey}`, "Content-Type": "application/json" },
+        body: JSON.stringify({
+          from: fromEmail, to: ["antennano@gmail.com"], reply_to: email,
+          subject: "New No Antenna strategic discussion request", text,
+        }),
+        signal: AbortSignal.timeout(10000),
+      });
+      const result = await delivery.json().catch(() => null) as { id?: string } | null;
+      if (!delivery.ok || !result?.id) {
+        console.error("Inquiry email delivery failed", delivery.status);
+        return Response.json({ error: "The email service could not accept your request. Please send your details by email." }, { status: 502 });
+      }
+      return Response.json({ ok: true }, { status: 201 });
     }
 
     const formUrl = "https://www.noantenna.com/";
