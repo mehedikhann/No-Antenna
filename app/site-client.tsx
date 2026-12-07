@@ -3,6 +3,7 @@
 import { FormEvent, useEffect, useState } from "react";
 import { BracketsCurly, FacebookLogo, InstagramLogo, LightbulbFilament, LinkedinLogo } from "@phosphor-icons/react";
 import { faqs } from "./faqs";
+import { CookieSettingsLink, trackEvent } from "./analytics";
 
 const serviceLinks: Record<string, [string, string]> = {
   "01": ["/custom-software-development", "Custom software details"],
@@ -153,6 +154,7 @@ export default function SiteClient() {
       if (fields.website) {
         form.reset();
         setFormState("success");
+        trackEvent("generate_lead", { service: String(fields.service || "not_selected") });
         return;
       }
       const response = await fetch("https://formsubmit.co/ajax/antennano@gmail.com", {
@@ -220,7 +222,7 @@ export default function SiteClient() {
           <div className="hero-inner container">
             <div className="hero-copy" data-reveal>
               <p className="eyebrow caption-1"><span className="status-dot" /> DIGITAL PRODUCTS, BUILT WITH PURPOSE</p>
-              <h1 className="heading-1">Your next idea deserves <span>a stronger build.</span></h1>
+              <h1 className="heading-1">Software development in Dhaka that <span>turns your idea into a product.</span></h1>
               <p className="body-3 hero-description">No Antenna is a software development company in Dhaka, Bangladesh. We build custom software, SaaS products, premium websites, web and mobile apps, games, and animated content, and we help businesses in Bangladesh and beyond expand their teams through staff augmentation.</p>
               <a className="primary-button button-md" href="#discussion">Book a strategic discussion</a>
               <p className="hero-note caption-2">Tell us what you are building. We will start with the right questions.</p>
@@ -361,7 +363,7 @@ export default function SiteClient() {
           </div>
         </section>
       </main>
-      <footer className="site-footer"><div className="container footer-top"><div><a className="footer-brand" href="#top" aria-label="No Antenna home"><img src="/no-antenna-wordmark.webp" alt="No Antenna" /></a><p className="body-6">Software built for what comes next.</p></div><div className="footer-contact"><div className="footer-nap"><a className="footer-email title-2" href="mailto:contact@noantenna.com">contact@noantenna.com</a><a className="footer-phone title-2" href="tel:+8801886500133">+880 1886 500133</a><p className="footer-hours caption-2">Dhaka, Bangladesh · Open every day, 9:00 AM to 7:00 PM (GMT+6)</p></div><nav className="footer-social" aria-label="Social media"><a href="https://web.facebook.com/noantenna1/" target="_blank" rel="noopener noreferrer"><FacebookLogo size={20} weight="fill" aria-hidden="true" />Facebook</a><a href="https://www.linkedin.com/company/noantenna/" target="_blank" rel="noopener noreferrer"><LinkedinLogo size={20} weight="fill" aria-hidden="true" />LinkedIn</a><a href="https://www.instagram.com/no.antenna" target="_blank" rel="noopener noreferrer"><InstagramLogo size={20} weight="regular" aria-hidden="true" />Instagram</a></nav></div></div><nav className="container footer-services caption-5" aria-label="Services"><a href="/custom-software-development">Custom software</a><a href="/saas-development">SaaS development</a><a href="/staff-augmentation">Staff augmentation</a><a href="/premium-website-development">Websites</a><a href="/game-development">Games</a><a href="/animated-content-development">Animation</a><a href="/web-and-mobile-app-development">Web &amp; mobile apps</a></nav><div className="container footer-bottom caption-5"><span>© 2026 No Antenna</span><span>Dhaka, Bangladesh · Working globally</span><div><a href="/blog">Blog</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="#top">Back to top</a></div></div></footer>
+      <footer className="site-footer"><div className="container footer-top"><div><a className="footer-brand" href="#top" aria-label="No Antenna home"><img src="/no-antenna-wordmark.webp" alt="No Antenna" /></a><p className="body-6">Software built for what comes next.</p></div><div className="footer-contact"><div className="footer-nap"><a className="footer-email title-2" href="mailto:contact@noantenna.com">contact@noantenna.com</a><a className="footer-phone title-2" href="tel:+8801886500133">+880 1886 500133</a><p className="footer-hours caption-2">Dhaka, Bangladesh · Open every day, 9:00 AM to 7:00 PM (GMT+6)</p></div><nav className="footer-social" aria-label="Social media"><a href="https://web.facebook.com/noantenna1/" target="_blank" rel="noopener noreferrer"><FacebookLogo size={20} weight="fill" aria-hidden="true" />Facebook</a><a href="https://www.linkedin.com/company/noantenna/" target="_blank" rel="noopener noreferrer"><LinkedinLogo size={20} weight="fill" aria-hidden="true" />LinkedIn</a><a href="https://www.instagram.com/no.antenna" target="_blank" rel="noopener noreferrer"><InstagramLogo size={20} weight="regular" aria-hidden="true" />Instagram</a></nav></div></div><nav className="container footer-services caption-5" aria-label="Services"><a href="/custom-software-development">Custom software</a><a href="/saas-development">SaaS development</a><a href="/staff-augmentation">Staff augmentation</a><a href="/premium-website-development">Websites</a><a href="/game-development">Games</a><a href="/animated-content-development">Animation</a><a href="/web-and-mobile-app-development">Web &amp; mobile apps</a></nav><div className="container footer-bottom caption-5"><span>© 2026 No Antenna</span><span>Dhaka, Bangladesh · Working globally</span><div><a href="/blog">Blog</a><a href="/privacy">Privacy</a><CookieSettingsLink /><a href="/terms">Terms</a><a href="#top">Back to top</a></div></div></footer>
     </>
   );
 }
