@@ -70,7 +70,7 @@ const props: ServicePageProps = {
       <p>An example from our own product work is <Link href="/work/athlo-club">Athlo Club</Link>, a sports platform for players and venues, built by No Antenna as a web app with Android and iOS apps. Our <Link href="/web-and-mobile-app-development">web and mobile app pricing</Link> is published, with typical projects from $500 to $10,000 USD.</p>
     </> },
     { id: "related", nav: "Related services", heading: "Related services", content: <>
-      <p>Building a subscription product? See <Link href="/saas-development">SaaS product development</Link>. Need extra engineers on a team you already run? See <Link href="/staff-augmentation">staff augmentation</Link>.</p>
+      <p>Building a subscription product? See <Link href="/saas-development">SaaS product development</Link>. Need extra engineers on a team you already run? See <Link href="/staff-augmentation">staff augmentation</Link>. Still shortlisting vendors? Use our checklist on <Link href="/blog/how-to-choose-a-custom-software-development-partner">how to choose a custom software development partner</Link>.</p>
     </> },
   ],
 };
