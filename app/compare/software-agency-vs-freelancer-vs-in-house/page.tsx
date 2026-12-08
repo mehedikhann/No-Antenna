@@ -170,6 +170,8 @@ export default function ComparisonPage() {
           <div className="article-point"><span>04</span><div><h3>What happens if the person doing the work disappears?</h3><p>If the project could not survive that, avoid depending on one person, or insist on documentation and your own accounts from day one.</p></div></div>
           <div className="article-point"><span>05</span><div><h3>Do you know yet whether demand exists?</h3><p>If not, avoid fixed salaries. Build the first version through a route you can stop, and hire once the product has proved itself.</p></div></div>
 
+          <p>If you decide an agency is the right route, our checklist on <Link href="/blog/how-to-choose-a-custom-software-development-partner">how to choose a custom software development partner</Link> shows how to shortlist, score and test the teams you speak to.</p>
+
           <h2 id="faq">Frequently asked questions</h2>
           {faqs.map(([q, a]) => <div key={q}><h3>{q}</h3><p>{a}</p></div>)}
 
