@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1143" width="2048" height="1143" role="img" aria-label="Diagram of a vendor scorecard with six criteria scored from one to five, next to four reasons to rule out a software partner early">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f1f1f"/><stop offset="1" stop-color="#141414"/></linearGradient>
+    <linearGradient id="tealFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#26d4c2" stop-opacity="0.9"/><stop offset="1" stop-color="#26d4c2" stop-opacity="0.15"/></linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity="0.028" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="2048" height="1143" fill="url(#bg)"/>
+  <rect width="2048" height="1143" fill="url(#grid)"/>
+  <rect x="0" y="0" width="2048" height="4" fill="url(#tealFade)"/>
+  <g font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="120" y="152" fill="#26d4c2" font-size="26" font-weight="700" letter-spacing="6">NO ANTENNA / CHOOSING A PARTNER</text>
+    <text x="120" y="248" fill="#f7faf7" font-size="74" font-weight="700">Score vendors on your risks</text>
+    <text x="120" y="310" fill="#b7c0ba" font-size="30">Agree the criteria and weights first. Then score each vendor from 1 to 5.</text>
+
+    <rect x="120" y="376" width="1100" height="640" rx="22" fill="#26d4c2" fill-opacity="0.07" stroke="#26d4c2" stroke-opacity="0.75" stroke-width="2"/>
+    <text x="168" y="440" fill="#26d4c2" font-size="22" font-weight="700" letter-spacing="4">SCORECARD</text>
+    <g fill="#f7faf7" font-size="30">
+      <text x="168" y="522">Understands your problem</text>
+      <text x="168" y="610">Relevant past work</text>
+      <text x="168" y="698">Technical depth</text>
+      <text x="168" y="786">Communication rhythm</text>
+      <text x="168" y="874">Security and support</text>
+      <text x="168" y="962">Price clarity and ownership terms</text>
+    </g>
+    <g fill="none" stroke="#26d4c2" stroke-opacity="0.8" stroke-width="3">
+      <g transform="translate(900 0)"><circle cx="0" cy="512" r="15"/><circle cx="52" cy="512" r="15"/><circle cx="104" cy="512" r="15"/><circle cx="156" cy="512" r="15"/><circle cx="208" cy="512" r="15"/></g>
+      <g transform="translate(900 0)"><circle cx="0" cy="600" r="15"/><circle cx="52" cy="600" r="15"/><circle cx="104" cy="600" r="15"/><circle cx="156" cy="600" r="15"/><circle cx="208" cy="600" r="15"/></g>
+      <g transform="translate(900 0)"><circle cx="0" cy="688" r="15"/><circle cx="52" cy="688" r="15"/><circle cx="104" cy="688" r="15"/><circle cx="156" cy="688" r="15"/><circle cx="208" cy="688" r="15"/></g>
+      <g transform="translate(900 0)"><circle cx="0" cy="776" r="15"/><circle cx="52" cy="776" r="15"/><circle cx="104" cy="776" r="15"/><circle cx="156" cy="776" r="15"/><circle cx="208" cy="776" r="15"/></g>
+      <g transform="translate(900 0)"><circle cx="0" cy="864" r="15"/><circle cx="52" cy="864" r="15"/><circle cx="104" cy="864" r="15"/><circle cx="156" cy="864" r="15"/><circle cx="208" cy="864" r="15"/></g>
+      <g transform="translate(900 0)"><circle cx="0" cy="952" r="15"/><circle cx="52" cy="952" r="15"/><circle cx="104" cy="952" r="15"/><circle cx="156" cy="952" r="15"/><circle cx="208" cy="952" r="15"/></g>
+    </g>
+
+    <rect x="1252" y="376" width="676" height="640" rx="22" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2"/>
+    <text x="1300" y="440" fill="#b7c0ba" font-size="22" font-weight="700" letter-spacing="4">RULE OUT EARLY</text>
+    <g fill="#e6eae6" font-size="28">
+      <text x="1300" y="522">A price with no discovery behind it</text>
+      <text x="1300" y="626">No way to check their past work</text>
+      <text x="1300" y="730">Vague answers on who owns the code</text>
+      <text x="1300" y="834">One fixed date promised for every</text>
+      <text x="1300" y="874">requirement</text>
+    </g>
+    <g stroke="#b7c0ba" stroke-opacity="0.5" stroke-width="2">
+      <line x1="1300" y1="560" x2="1880" y2="560"/><line x1="1300" y1="664" x2="1880" y2="664"/><line x1="1300" y1="768" x2="1880" y2="768"/>
+    </g>
+  </g>
+</svg>
