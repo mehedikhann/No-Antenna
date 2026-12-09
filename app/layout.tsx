@@ -22,6 +22,7 @@ const organizationJsonLd = {
         "https://www.linkedin.com/company/noantenna/",
         "https://web.facebook.com/noantenna1/",
         "https://www.instagram.com/no.antenna",
+        "https://clutch.co/profile/no-antenna",
       ],
     },
     {
@@ -66,6 +67,7 @@ const organizationJsonLd = {
         "https://www.linkedin.com/company/noantenna/",
         "https://web.facebook.com/noantenna1/",
         "https://www.instagram.com/no.antenna",
+        "https://clutch.co/profile/no-antenna",
       ],
     },
     {
