@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/` },
     { url: `${siteUrl}/custom-software-development`, lastModified: "2026-12-02" },
     { url: `${siteUrl}/saas-development`, lastModified: "2026-12-02" },
-    { url: `${siteUrl}/staff-augmentation`, lastModified: "2026-12-02" },
+    { url: `${siteUrl}/staff-augmentation`, lastModified: "2026-12-09" },
     { url: `${siteUrl}/premium-website-development`, lastModified: "2026-12-02" },
     { url: `${siteUrl}/game-development`, lastModified: "2026-12-02" },
     { url: `${siteUrl}/animated-content-development`, lastModified: "2026-12-02" },

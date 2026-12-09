@@ -3,8 +3,8 @@ import Link from "next/link";
 import ServicePage, { serviceMetadata, type ServicePageProps } from "../service-page";
 
 const path = "/staff-augmentation";
-const title = "Staff Augmentation for Software Teams | No Antenna";
-const description = "Add a Forward Deployed Engineer, Full Stack Engineer, UI/UX designer or Web & Mobile App Developer to your team. Staff augmentation from Dhaka, Bangladesh.";
+const title = "IT Staff Augmentation in Bangladesh | No Antenna";
+const description = "IT staff augmentation from Dhaka, Bangladesh. Add a Forward Deployed Engineer, Full Stack Engineer, UI/UX designer or Web & Mobile App Developer to your team.";
 
 export const metadata: Metadata = {
   ...serviceMetadata({ path, title, description }),
@@ -14,11 +14,19 @@ export const metadata: Metadata = {
     "software developer staff augmentation",
     "staff augmentation services",
     "hire software developers Bangladesh",
+    "IT staff augmentation Dhaka",
+    "technology staff augmentation",
+    "workforce augmentation",
+    "talent augmentation",
+    "augment your software team",
   ],
 };
 
 const faqs: [string, string][] = [
   ["What is staff augmentation?", "It is adding outside specialists to your own team for a period of time. They work on your product and take direction from your people, while the provider that supplied them remains their employer."],
+  ["What types of roles can be filled through IT staff augmentation?", "With No Antenna, four: Forward Deployed Engineer, Full Stack Engineer, UI/UX designer and Web & Mobile App Developer. Each is added to your team and takes direction from you. If you need a role that is not on this list, ask and we will tell you plainly whether we can help."],
+  ["Is workforce augmentation or talent augmentation the same thing?", "Yes. Staff augmentation is also called IT staff augmentation, technology staff augmentation, workforce augmentation or talent augmentation. In each case you add outside specialists to a team you run, instead of handing a whole project to a provider."],
+  ["Can augmented engineers work with an agile team?", "They work inside your team and follow how you work. If you run sprints, planning and reviews, they take part in them. We agree the communication rhythm with you at the start, and write it down along with the roles and the length of the engagement."],
   ["Which roles can I add to my team?", "We offer four roles: Forward Deployed Engineer, Full Stack Engineer, UI/UX designer and Web & Mobile App Developer. Tell us which one you need, the skills that matter for your product and how long you expect to need them."],
   ["How do I start a staff augmentation engagement with No Antenna?", "Tell us the roles you need, the skills, when you want to start and how long you expect to need them. We talk through the details with you before anything is agreed."],
   ["What does staff augmentation cost?", "Staff augmentation is custom priced. The rate depends on the role and how long you need it, so we quote after a discussion and put the commercial terms in writing before anything starts."],
@@ -32,20 +40,24 @@ const props: ServicePageProps = {
   title,
   description,
   eyebrow: "STAFF AUGMENTATION",
-  h1: "Staff Augmentation for Software Teams",
+  h1: "IT Staff Augmentation in Dhaka, Bangladesh",
   deck: "Add software specialists when you need extra capacity or expertise, with a clear role and delivery rhythm.",
   serviceName: "Staff augmentation",
   serviceType: "Staff augmentation",
   formService: "staff-augmentation",
-  updated: "2026-12-02",
-  updatedLabel: "December 2, 2026",
+  updated: "2026-12-09",
+  updatedLabel: "December 9, 2026",
   faqs,
   ctaHeading: "Thinking about adding people to your team?",
   ctaText: "Tell us the roles, the skills and how long you expect to need them. If another model would suit you better, we will say so.",
   sections: [
     { id: "what-we-offer", nav: "What we offer", heading: "What we offer", content: <>
-      <p>No Antenna is a software company in Dhaka that offers staff augmentation: dedicated talent, flexible capacity and integration into your team. You bring a clear need, such as a deadline, a missing skill or a project that has grown, and we help you add people to meet it.</p>
+      <p>No Antenna is a software company in Dhaka that offers staff augmentation: dedicated talent, flexible capacity and integration into your team. You bring a clear need, such as a deadline, a missing skill or a project that has grown, and we help you add people to meet it. If you want to augment your staff with software engineers or a designer, this is the arrangement.</p>
       <p>This is an arrangement where you direct the work. If you would rather hand over a whole product, our <Link href="/custom-software-development">custom software</Link> and <Link href="/saas-development">SaaS</Link> work is organised differently.</p>
+    </> },
+    { id: "other-names", nav: "Other names", heading: "Staff augmentation, workforce augmentation and talent augmentation", content: <>
+      <p>You may see this model called IT staff augmentation, technology staff augmentation, workforce augmentation, talent augmentation or team augmentation. The idea is the same in every case: you add specialists to a team you already run, for as long as you need them.</p>
+      <p>It differs from outsourcing, where a provider takes responsibility for a defined piece of work. For the full comparison see <Link href="/blog/what-is-staff-augmentation-guide-for-software-teams">What Is Staff Augmentation?</Link></p>
     </> },
     { id: "roles", nav: "Roles", heading: "Roles you can add", content: <>
       <p>We currently offer four roles. Each is added to your team and takes direction from you.</p>
