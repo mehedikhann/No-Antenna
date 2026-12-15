@@ -5,6 +5,8 @@ import { useCallback, useEffect, useState } from "react";
 
 // Measurement IDs are public. NEXT_PUBLIC_GA_ID can override this value in Vercel.
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-7Z5QP3LLVG";
+// Container IDs are public. NEXT_PUBLIC_GTM_ID can override this value in Vercel.
+const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-NBFZC76D";
 const STORAGE_KEY = "na-analytics-consent";
 const OPEN_EVENT = "na-cookie-settings";
 
@@ -87,9 +89,10 @@ export default function Analytics() {
     {choice === "granted" && <>
       <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
       <Script id="ga-init" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow_ad_personalization_signals:false});`}</Script>
+      {GTM_ID && <Script id="gtm-init" strategy="afterInteractive">{`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`}</Script>}
     </>}
     {open && <div className="cookie-banner" role="dialog" aria-live="polite" aria-label="Analytics cookies">
-      <p>We would like to use Google Analytics to see which pages lead to enquiries. It sets analytics cookies only if you accept. No advertising cookies are used. <a href="/privacy">Privacy notice</a></p>
+      <p>We would like to use Google Analytics and Google Tag Manager to see which pages lead to enquiries. They run only if you accept. No advertising cookies are used. <a href="/privacy">Privacy notice</a></p>
       <div className="cookie-banner-actions">
         <button type="button" className="cookie-btn" onClick={() => decide("denied")}>Decline</button>
         <button type="button" className="cookie-btn" onClick={() => decide("granted")}>Accept</button>
