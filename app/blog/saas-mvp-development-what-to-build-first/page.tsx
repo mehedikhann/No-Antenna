@@ -3,16 +3,19 @@ import Link from "next/link";
 import BlogShell from "../blog-shell";
 
 const title = "SaaS MVP Development: What to Build First, and What to Leave Out";
-const description = "How to scope the first version of a SaaS product: find the core loop, decide what to defer, and understand what a working first release costs and takes.";
+const description = "How to build an MVP for a SaaS startup: find the core loop, decide what to defer, and understand what a working first release costs and takes.";
 
 export const metadata: Metadata = {
-  title: `${title} | No Antenna`,
+  title: "SaaS MVP Development: What to Build First | No Antenna",
   description,
   keywords: [
     "SaaS MVP development",
     "How to build a SaaS product",
     "SaaS product development",
     "MVP scope",
+    "MVP for SaaS startup",
+    "how to create a SaaS MVP",
+    "SaaS MVP design",
     "SaaS development cost",
     "Software development Bangladesh",
   ],
@@ -36,6 +39,14 @@ export const metadata: Metadata = {
 
 const articleUrl = "https://www.noantenna.com/blog/saas-mvp-development-what-to-build-first";
 
+const faqs: [string, string][] = [
+  ["What is a SaaS MVP?", "A SaaS MVP is the first working version of a subscription software product. It lets real users complete the one job the product exists for, so you can learn whether people want it before you build the rest."],
+  ["How do you create an MVP for a SaaS startup?", "Write the core loop as one sentence, list only what that loop needs, build it end to end with real data, and release it to a small group of first users. Then add features when different people ask for them without being prompted. The sections above set out each step."],
+  ["What should a SaaS MVP include?", "One complete loop: a user signs up, does the single job the product exists for, sees the result, and has a reason to come back. Anything that can be removed without breaking that loop belongs in a later release."],
+  ["How long does it take to build a SaaS MVP?", "It depends on how complex the core loop is. A narrow single-loop product can reach a usable first version in a few weeks. Payments, real-time features, and regulated data each add meaningful time."],
+  ["What should you not build into a first SaaS release?", "Admin dashboards, broad configuration settings, every possible integration, and a mobile app, unless the job itself is mobile. These are cheaper to add after real users exist. Tenant data separation, backups, and regulatory requirements are the exceptions and should be designed in from the start."],
+];
+
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -46,7 +57,7 @@ const articleJsonLd = {
       description,
       image: "https://www.noantenna.com/saas-mvp.svg",
       datePublished: "2026-12-01T00:00:00+06:00",
-      dateModified: "2026-12-01T00:00:00+06:00",
+      dateModified: "2026-12-24T00:00:00+06:00",
       inLanguage: "en",
       mainEntityOfPage: articleUrl,
       about: [
@@ -64,32 +75,11 @@ const articleJsonLd = {
     {
       "@type": "FAQPage",
       "@id": `${articleUrl}#faq`,
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What should a SaaS MVP include?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "One complete loop: a user signs up, does the single job the product exists for, sees the result, and has a reason to come back. Anything that can be removed without breaking that loop belongs in a later release.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "How long does it take to build a SaaS MVP?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "It depends on how complex the core loop is. A narrow single-loop product can reach a usable first version in a few weeks. Payments, real-time features, and regulated data each add meaningful time.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What should you not build into a first SaaS release?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Admin dashboards, broad configuration settings, every possible integration, and a mobile app, unless the job itself is mobile. These are cheaper to add after real users exist. Tenant data separation, backups, and regulatory requirements are the exceptions and should be designed in from the start.",
-          },
-        },
-      ],
+      mainEntity: faqs.map(([name, text]) => ({
+        "@type": "Question",
+        name,
+        acceptedAnswer: { "@type": "Answer", text },
+      })),
     },
   ],
 };
@@ -104,7 +94,7 @@ export default function ArticlePage() {
           <p className="caption-3">SAAS / PRODUCT DEVELOPMENT</p>
           <h1>{title}</h1>
           <p className="article-deck">Most first versions fail from being too wide, not too small. Here is how to find the one thing your product has to do well.</p>
-          <div className="article-byline"><span>By No Antenna</span><span aria-hidden="true">·</span><time dateTime="2026-12-01">December 1, 2026</time></div>
+          <div className="article-byline"><span>By No Antenna</span><span aria-hidden="true">·</span><time dateTime="2026-12-01">December 1, 2026</time><span aria-hidden="true">·</span><span>Updated <time dateTime="2026-12-24">December 24, 2026</time></span></div>
         </div>
       </div></header>
 
@@ -123,6 +113,7 @@ export default function ArticlePage() {
             <a href="#exceptions">What you cannot defer</a>
             <a href="#cost">Cost and time</a>
             <a href="#after">After launch</a>
+            <a href="#faq">FAQ</a>
           </nav>
         </aside>
 
@@ -170,6 +161,9 @@ export default function ArticlePage() {
           <p>The launch is where the useful information starts, and the metric that matters is narrower than most dashboards suggest. Signups tell you your marketing worked. What you need to know is whether somebody completed the loop, and then came back and completed it again. That second time is the first real evidence you have built something people want.</p>
           <p>Two habits are worth more than any tool in the first few months. Talk to your first ten users directly, by call or message, not by survey. And add something from the deferred list only when people ask for it twice, unprompted. The first request is a preference. The second one, from a different person, is a pattern.</p>
           <p>Build the loop. Watch what happens. Expand from evidence rather than from the feature list you wrote before you had any.</p>
+
+          <h2 id="faq">Frequently asked questions</h2>
+          {faqs.map(([q, a]) => <div key={q}><h3>{q}</h3><p>{a}</p></div>)}
 
           <div className="article-cta">
             <p className="caption-3">NEXT STEP</p>
