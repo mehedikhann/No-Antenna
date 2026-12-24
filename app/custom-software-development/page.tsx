@@ -48,7 +48,7 @@ const props: ServicePageProps = {
     { id: "when-it-fits", nav: "When it fits", heading: "When custom software makes sense", content: <>
       <p><strong>It tends to fit</strong> when your process is specific to your business, when off-the-shelf tools force workarounds, when several systems need to share data, or when you want to own and control the system you depend on.</p>
       <p><strong>It may not fit</strong> when a standard tool already does the job well, or when the need is a marketing website, which is a different and smaller piece of work. We would rather say so in the first conversation than sell you more than you need.</p>
-      <p>Not sure whether to hire an agency, a freelancer or your own engineers? Our <Link href="/compare/software-agency-vs-freelancer-vs-in-house">comparison of the three routes</Link> sets out the trade-offs, including where an agency is the wrong choice.</p>
+      <p>Not sure whether to hire an agency, a freelancer or your own engineers? Our <Link href="/compare/software-agency-vs-freelancer-vs-in-house">comparison of the three routes</Link> sets out the trade-offs, including where an agency is the wrong choice. If you are weighing a ready-made product, read <Link href="/blog/custom-software-vs-off-the-shelf-how-to-decide">custom software vs off-the-shelf: how to decide</Link>.</p>
     </> },
     { id: "prepare", nav: "What to prepare", heading: "What helps us in the first conversation", content: <>
       <p>You do not need a specification. These five things are enough:</p>

@@ -342,6 +342,7 @@ export default function SiteClient() {
               <div className="blog-feature-copy"><p className="caption-3 blog-kicker">STAFF AUGMENTATION <span>·</span> DECEMBER 2, 2026</p><h3 className="heading-3"><a href="/blog/what-is-staff-augmentation-guide-for-software-teams">What Is Staff Augmentation? A Practical Guide for Software Teams</a></h3><p className="body-3">How adding engineers to your team works, how it differs from outsourcing and freelancers, and what to check in the contract before you sign.</p><a className="text-link button-md" href="/blog/what-is-staff-augmentation-guide-for-software-teams">Read the article</a></div>
             </article>
             <ul className="guide-list" aria-label="More guides for buyers" data-reveal>
+              <li><a href="/blog/custom-software-vs-off-the-shelf-how-to-decide"><span className="caption-3">BUY OR BUILD</span><strong>Custom Software vs Off-the-Shelf: How to Decide</strong></a></li>
               <li><a href="/blog/how-to-choose-a-custom-software-development-partner"><span className="caption-3">CHOOSING A PARTNER</span><strong>How to Choose a Custom Software Development Partner</strong></a></li>
               <li><a href="/blog/app-development-cost-in-bangladesh"><span className="caption-3">APPS / PRICING</span><strong>How Much Does App Development Cost in Bangladesh?</strong></a></li>
               <li><a href="/blog/saas-mvp-development-what-to-build-first"><span className="caption-3">SAAS</span><strong>SaaS MVP Development: What to Build First</strong></a></li>

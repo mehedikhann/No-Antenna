@@ -54,6 +54,7 @@ export default function ArticlePage() {
           <p>Consider <strong>Horizon Fulfillment</strong>, a mid-sized third-party logistics provider in an illustrative scenario. It processes over 500 B2B orders daily, but its tech stack is fragmented. Sales lives in a rigid CRM, inventory is tracked on shared spreadsheets, and billing happens in an isolated accounting tool.</p>
           <p>Because these systems do not natively communicate, three full-time administrative staff download CSV files from the CRM, cross-reference them with the inventory spreadsheet, and manually type invoices into the accounting software. Order processing takes 45 minutes per batch. Human error is high, and growth is constrained.</p>
           <p>They do not need another generic app. They need a central engine.</p>
+          <p>Not every business needs a build. Our guide to <Link href="/blog/custom-software-vs-off-the-shelf-how-to-decide">custom software vs off-the-shelf</Link> explains when buying a product is the better choice.</p>
           <p className="article-disclosure"><strong>Illustrative example:</strong> Horizon Fulfillment and the figures in this article are a hypothetical scenario. They are not a No Antenna client engagement or verified performance results.</p>
 
           <h2 id="custom-automation">How Custom Software Redefines Automation</h2>
