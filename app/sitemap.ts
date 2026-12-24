@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/work/athlo-club` },
     { url: `${siteUrl}/blog` },
     { url: `${siteUrl}/compare/software-agency-vs-freelancer-vs-in-house`, lastModified: "2026-12-02" },
+    { url: `${siteUrl}/blog/custom-software-vs-off-the-shelf-how-to-decide`, lastModified: "2026-12-24" },
     { url: `${siteUrl}/blog/what-is-staff-augmentation-guide-for-software-teams`, lastModified: "2026-12-24" },
     { url: `${siteUrl}/blog/how-to-choose-a-custom-software-development-partner`, lastModified: "2026-12-08" },
     { url: `${siteUrl}/blog/app-development-cost-in-bangladesh`, lastModified: "2026-12-07" },

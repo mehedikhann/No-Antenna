@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1143" width="2048" height="1143" role="img" aria-label="Three columns comparing when to buy off-the-shelf software, when to build custom software, and when to combine both">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f1f1f"/><stop offset="1" stop-color="#141414"/></linearGradient>
+    <linearGradient id="tealFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#26d4c2" stop-opacity="0.9"/><stop offset="1" stop-color="#26d4c2" stop-opacity="0.15"/></linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity="0.028" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="2048" height="1143" fill="url(#bg)"/>
+  <rect width="2048" height="1143" fill="url(#grid)"/>
+  <rect x="0" y="0" width="2048" height="4" fill="url(#tealFade)"/>
+  <g font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="120" y="152" fill="#26d4c2" font-size="26" font-weight="700" letter-spacing="6">NO ANTENNA / BUY OR BUILD</text>
+    <text x="120" y="248" fill="#f7faf7" font-size="74" font-weight="700">Buy, build, or combine</text>
+    <text x="120" y="310" fill="#b7c0ba" font-size="30">Match the option to how specific your process is. Test a product with real data first.</text>
+
+    <rect x="120" y="376" width="560" height="640" rx="22" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2"/>
+    <text x="168" y="440" fill="#b7c0ba" font-size="22" font-weight="700" letter-spacing="4">BUY OFF THE SHELF</text>
+    <g fill="#e6eae6" font-size="30">
+      <text x="168" y="528">The need is common</text>
+      <text x="168" y="628">You need it soon</text>
+      <text x="168" y="728">A product fits most of</text>
+      <text x="168" y="772">your process</text>
+      <text x="168" y="872">Nobody to maintain code</text>
+    </g>
+    <g stroke="#b7c0ba" stroke-opacity="0.5" stroke-width="2">
+      <line x1="168" y1="566" x2="632" y2="566"/><line x1="168" y1="666" x2="632" y2="666"/><line x1="168" y1="810" x2="632" y2="810"/>
+    </g>
+
+    <rect x="744" y="376" width="560" height="640" rx="22" fill="#26d4c2" fill-opacity="0.07" stroke="#26d4c2" stroke-opacity="0.75" stroke-width="2"/>
+    <text x="792" y="440" fill="#26d4c2" font-size="22" font-weight="700" letter-spacing="4">BUILD CUSTOM</text>
+    <g fill="#f7faf7" font-size="30">
+      <text x="792" y="528">Your process is your edge</text>
+      <text x="792" y="628">Systems must share data</text>
+      <text x="792" y="728">Per-user fees keep growing</text>
+      <text x="792" y="828">You need to own the system</text>
+    </g>
+    <g stroke="#26d4c2" stroke-opacity="0.5" stroke-width="2">
+      <line x1="792" y1="566" x2="1256" y2="566"/><line x1="792" y1="666" x2="1256" y2="666"/><line x1="792" y1="766" x2="1256" y2="766"/>
+    </g>
+
+    <rect x="1368" y="376" width="560" height="640" rx="22" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2"/>
+    <text x="1416" y="440" fill="#b7c0ba" font-size="22" font-weight="700" letter-spacing="4">COMBINE BOTH</text>
+    <g fill="#e6eae6" font-size="30">
+      <text x="1416" y="528">Buy the standard parts</text>
+      <text x="1416" y="628">Build only the part</text>
+      <text x="1416" y="672">that is yours</text>
+      <text x="1416" y="772">Connect them</text>
+      <text x="1416" y="872">Review as needs change</text>
+    </g>
+    <g stroke="#b7c0ba" stroke-opacity="0.5" stroke-width="2">
+      <line x1="1416" y1="566" x2="1880" y2="566"/><line x1="1416" y1="710" x2="1880" y2="710"/><line x1="1416" y1="810" x2="1880" y2="810"/>
+    </g>
+  </g>
+</svg>

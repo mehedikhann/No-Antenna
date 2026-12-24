@@ -127,6 +127,7 @@ export default function ArticlePage() {
           <h2 id="problem">Step 1: Define the problem, the scope and who decides</h2>
           <p>Before you contact any vendor, write the problem in a few plain sentences. Add who will use the software and what result would count as success. A partner can only be judged against something you have defined.</p>
           <p>Then name who decides. Projects slow down when three people each believe they approve the work. Pick one owner for scope and one for budget, and tell every vendor who they are.</p>
+          <p>If you are not yet sure that you need a custom build at all, read <Link href="/blog/custom-software-vs-off-the-shelf-how-to-decide">custom software vs off-the-shelf: how to decide</Link> first.</p>
           <p>If you cannot define the scope yet, that is acceptable. Choose a partner that offers discovery, because shaping the idea is part of the job.</p>
 
           <h2 id="shortlist">Step 2: Build a shortlist and score it</h2>
