@@ -6,11 +6,11 @@ const siteUrl = "https://www.noantenna.com";
 const path = "/careers";
 const url = `${siteUrl}${path}`;
 const title = "Careers at No Antenna | Software Company in Dhaka, Bangladesh";
-const description = "Careers at No Antenna, a software development company in Dhaka. Open roles: Forward Deployed Engineer (Remote) and Business Development Executive (Hybrid).";
+const description = "Careers at No Antenna, a software development company in Dhaka. Open roles: Forward Deployed Engineer (Remote) and Business Development Executive (Hybrid, Dhaka).";
 const applyHref = "mailto:contact@noantenna.com?subject=Application%20to%20No%20Antenna";
 const roles = [
   { title: "Forward Deployed Engineer", mode: "Remote", subject: "Application%3A%20Forward%20Deployed%20Engineer" },
-  { title: "Business Development Executive", mode: "Hybrid", subject: "Application%3A%20Business%20Development%20Executive" },
+  { title: "Business Development Executive", mode: "Hybrid, Dhaka", subject: "Application%3A%20Business%20Development%20Executive" },
 ];
 
 export const metadata: Metadata = {
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
 };
 
 const faqs: [string, string][] = [
-  ["Is No Antenna hiring right now?", "Yes, for two roles: Forward Deployed Engineer (Remote) and Business Development Executive (Hybrid). You can also send an open application. If your background fits something we are working on, we will get in touch."],
-  ["Is the Forward Deployed Engineer role remote?", "Yes. The Forward Deployed Engineer role is remote. The Business Development Executive role is hybrid."],
+  ["Is No Antenna hiring right now?", "Yes, for two roles: Forward Deployed Engineer (Remote) and Business Development Executive (Hybrid, Dhaka). You can also send an open application. If your background fits something we are working on, we will get in touch."],
+  ["Is the Forward Deployed Engineer role remote?", "Yes. The Forward Deployed Engineer role is remote. The Business Development Executive role is hybrid and based in Dhaka."],
   ["How do I apply to No Antenna?", "Email contact@noantenna.com with your CV, links to your work and a short note about what you want to do. There is no application form to fill in."],
   ["Where is No Antenna based?", "We are based in Dhaka, Bangladesh (GMT+6) and open every day from 9:00 AM to 7:00 PM. Tell us where you are located and when you could start."],
   ["I want to hire engineers from No Antenna, not work here. Where do I go?", "That is our staff augmentation service. See the IT staff augmentation page, or book a strategic discussion and tell us the roles you need."],
@@ -93,7 +93,7 @@ export default function CareersPage() {
         <div className="article-heading">
           <p className="caption-3">CAREERS</p>
           <h1>Careers at No Antenna</h1>
-          <p className="article-deck">We are a software company in Dhaka that builds custom software, SaaS products, websites, apps, games and animated content. We are hiring a Forward Deployed Engineer (Remote) and a Business Development Executive (Hybrid), and we also read open applications.</p>
+          <p className="article-deck">We are a software company in Dhaka that builds custom software, SaaS products, websites, apps, games and animated content. We are hiring a Forward Deployed Engineer (Remote) and a Business Development Executive (Hybrid, Dhaka), and we also read open applications.</p>
           <div className="service-hero-actions" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "16px 24px", margin: "26px 0 22px" }}>
             <a className="primary-button button-md" href="#openings">See open roles</a>
             <a className="text-link button-md" href="mailto:contact@noantenna.com">contact@noantenna.com</a>
