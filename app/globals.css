@@ -486,6 +486,8 @@ img { max-width: 100%; display: block; }
 .service-landing .service-aside-cta { display: inline-flex; margin-top: 22px; }
 .service-landing .article-body ul { margin: 0 0 22px; padding-left: 22px; line-height: 1.7; }
 .service-landing .article-body li { margin-bottom: 6px; }
+.service-landing .article-body ul.job-list { list-style: disc; }
+.service-landing .article-body ul.job-list li::marker { color: #087e73; }
 .service-landing .article-body section { margin: 0; }
 
 /* Footer service links get their own row so the legal row stays short. */
