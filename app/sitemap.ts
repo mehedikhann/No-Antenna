@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/blog/app-development-cost-in-bangladesh`, lastModified: "2026-12-07" },
     { url: `${siteUrl}/blog/saas-mvp-development-what-to-build-first`, lastModified: "2026-12-24" },
     { url: `${siteUrl}/blog/beyond-the-box-custom-software-business-automation`, lastModified: "2026-11-16" },
+    { url: `${siteUrl}/careers`, lastModified: "2026-12-28" },
     { url: `${siteUrl}/privacy` },
     { url: `${siteUrl}/terms` },
   ];
