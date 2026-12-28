@@ -23,6 +23,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/blog/saas-mvp-development-what-to-build-first`, lastModified: "2026-12-24" },
     { url: `${siteUrl}/blog/beyond-the-box-custom-software-business-automation`, lastModified: "2026-11-16" },
     { url: `${siteUrl}/careers`, lastModified: "2026-12-28" },
+    { url: `${siteUrl}/careers/forward-deployed-engineer`, lastModified: "2026-12-28" },
+    { url: `${siteUrl}/careers/business-development-executive`, lastModified: "2026-12-28" },
     { url: `${siteUrl}/privacy` },
     { url: `${siteUrl}/terms` },
   ];
